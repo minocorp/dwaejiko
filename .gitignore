@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+.DS_Store
+__pycache__/
+data/genrank_raw/
+data/categories_3country.json

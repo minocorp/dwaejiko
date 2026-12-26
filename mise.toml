@@ -1,0 +1,13 @@
+[tools]
+bun = "1.4.5"
+node = "22"
+python = "3.12"
+
+[tasks.build]
+run = "bun run build:all"
+
+[tasks.verify]
+run = "bun run verify"
+
+[tasks.serve]
+run = "bun run serve"
