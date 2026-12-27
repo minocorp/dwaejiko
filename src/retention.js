@@ -24,7 +24,7 @@ export function bagRow(cat, place, done) {
   const install = bypassOf(cat, place);
   const same = install?.rank === 1;
   const next = install ? out(install.store_url, same ? "App Store" : `#${install.rank} ${name(install.name)}`) : `<a class="link" href="/guide/">${outcomeOf(cat, place) === "locked" ? "현지 인증 필요" : outcomeOf(cat, place) === "web" ? "웹에서 사용" : "2계정 필요"}</a>`;
-  return `<li><label class="check"><input type="checkbox" data-done="${esc(cat.key)}"${done ? " checked" : ""} /><span>${lamp(stateOf(app))}<b>${name(app.name)}</b></span></label><span class="bag-next">${same ? "" : "→ "}${next}${out(rankingOf(cat, place), "GenRank", "link muted")}</span><button type="button" class="drop" data-pack="${esc(cat.key)}" aria-label="${esc(app.name)} 빼기">빼기</button></li>`;
+  return `<li><label class="check"><input type="checkbox" data-done="${esc(cat.key)}"${done ? " checked" : ""} /><span>${lamp(stateOf(app))}<b>${name(app.name)}</b></span></label><span class="bag-next">${same ? "" : "→ "}${next}${out(rankingOf(cat, place), "GenRank.com", "link muted")}</span><button type="button" class="drop" data-pack="${esc(cat.key)}" aria-label="${esc(app.name)} 빼기">빼기</button></li>`;
 }
 
 export const bagTitle = ({ own, trip }) => (own ? `${PLACES[trip].city} 출국 가방 · 이 브라우저에 자동 저장됨` : "기본 출국 가방 · 클릭해 편집·자동 저장");

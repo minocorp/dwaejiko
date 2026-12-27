@@ -238,22 +238,11 @@ input[type="search"], input[type="date"], select { min-height: 46px; padding: 0 
 .card::backdrop { background: rgb(20 20 19 / 0.55); }
 .card canvas { display: block; width: 100%; height: auto; border-radius: 10px; }
 
-#ai-paste-audit { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
-#ai-paste-audit > header { grid-column: 1 / -1; }
-.paste-in label { display: block; margin-bottom: 8px; font-weight: 700; }
-.samples { display: flex; flex-wrap: wrap; align-items: center; gap: 11px 9px; margin-top: 14px; font-size: 14px; }
-.samples > span:first-child { flex-basis: 100%; color: var(--muted); }
-.report-sum { font-size: 20px; font-weight: 700; line-height: 1.4; }
-.report-text:lang(ja), blockquote:lang(ja), textarea { word-break: normal; line-break: strict; }
-.report-text { max-height: 340px; margin-top: 10px; overflow-y: auto; font-size: 15px; line-height: 1.9; white-space: pre-wrap; }
+blockquote:lang(ja), textarea { word-break: normal; line-break: strict; }
 mark { padding: 2px 4px; border-radius: 5px; background: var(--groove); color: inherit; font-weight: 700; }
 mark.red { background: var(--led-red-bg); color: #B42318; text-decoration: line-through; text-decoration-thickness: 2px; }
 mark.amber { background: var(--led-amber-bg); color: var(--led-amber); }
 mark.green { background: var(--led-green-bg); color: var(--led-green); }
-.report-fixes { margin-block: 12px 18px; }
-.report-fixes li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; min-height: 40px; box-shadow: 0 -1px 0 #DDDAD0; }
-.report-fixes li > span { min-width: 5.5em; font-weight: 700; }
-.report-none { font-size: 17px; font-weight: 700; margin-bottom: 18px; }
 
 #bag { display: grid; grid-template-columns: 228px minmax(0, 1fr) 320px; gap: 0 44px; }
 #bag > header { grid-column: 1 / -1; }

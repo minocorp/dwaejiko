@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import http from "node:http";
 import path from "node:path";
-import { PHONES, QUICK_TESTS, STARTER_BAG, appOf, bypassOf, inspectAnswer, outcomeOf, ro, tally } from "../src/model.js";
+import { PHONES, QUICK_TESTS, STARTER_BAG, appOf, bypassOf, outcomeOf, ro, tally } from "../src/model.js";
 import { STATE_COPY } from "../src/status.js";
 
 const { chromium } = await import(process.env.PLAYWRIGHT_MODULE ?? "playwright");
@@ -212,17 +212,6 @@ const FLOWS = {
     const png = await download(page, "#card-save");
     assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1080, 1350]);
     assert.ok(png.length > 40_000, "card is blank");
-  }],
-  "받은 답변 검산과 되묻기": [{}, async (page) => {
-    const answer = "도쿄에서는 페이페이(PayPay)와 메르카리를 깔고, 지도는 구글맵, 택시는 GO를 쓰세요.";
-    const { found } = inspectAnswer(answer, cats, "jp", aliases);
-    const banned = found.filter(({ slot }) => slot.state === "blocked").map(({ slot }) => slot.name);
-    await page.fill("#paste", answer);
-    await shows(page, "#report", `앱 ${found.length}개 중 ${banned.length ? `${banned.length}개는 한국 앱스토어에 없음` : "차단 앱 없음"}`);
-    await page.tap("#reask");
-    await saysCopied(page, "한국 앱스토어 계정으로 지금 설치되는 앱만", ...banned);
-    await page.fill("#paste", "점심은 라멘이 좋습니다.");
-    await shows(page, "#report", "이 글에는 없습니다");
   }],
   "가방, D-day, .ics, 링크, 다시 열기": [{}, async (page) => {
     const mine = find(STARTER_BAG[0]);

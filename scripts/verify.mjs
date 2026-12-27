@@ -42,8 +42,13 @@ for (const [url, html] of pages) {
     seen[kind].add(value);
   }
   expect(found["og:image"] && fs.existsSync(path.join(DIST, found["og:image"])), `${at}: share image file missing`);
-  expect(html.includes("<style>") && html.includes("--chassis:#F4F3EE") && html.includes("@media (max-width:899px)"), `${at}: critical tokens or mobile rule missing from inline style`);
-  expect(html.includes('href="/assets/style.css"') && html.includes('href="/assets/mobile.css"'), `${at}: stylesheets not linked`);
+  expect(
+    html.includes("<style>") &&
+      html.includes("--chassis:#F4F3EE") &&
+      html.includes("@media (max-width:899px)") &&
+      html.includes("@media (max-width:640px)"),
+    `${at}: full minified stylesheet is not inlined`
+  );
   expect(html.includes("출처: GenRank.com"), `${at}: missing 출처: GenRank.com`);
   expect(/genrank\.com\/[a-z-]+\/(c|e|q)\//.test(html), `${at}: missing a GenRank deep link`);
   expect(Object.values(editions).every((week) => html.includes(week)), `${at}: missing a measurement week`);
@@ -56,12 +61,15 @@ const home = pages.get("");
 expect(pages.size === EXPECTED.pages, `expected ${EXPECTED.pages} pages, built ${pages.size}`);
 expect(images.length === EXPECTED.pages, `expected ${EXPECTED.pages} share images, built ${images.length}`);
 expect(images.every((file) => fs.statSync(file).size > 5000), "a share image is blank");
+expect(!home.includes('id="ai-paste-audit"'), "home still contains removed paste-auditor");
+expect(home.indexOf("<body>") < 36000, `<body> starts too late at char ${home.indexOf("<body>")}`);
 expect(count(home, /href="\/swap\/[^"]+"/g) === EXPECTED.swaps, "home does not link every swap page");
 expect(count(home, /href="\/q\/[^"]+"/g) === EXPECTED.questions, "home does not link every question page");
-const bag = home.slice(home.indexOf('<section class="module" id="bag">'), home.indexOf('<section class="module" id="audit">'));
+expect((home.match(/>GenRank\.com<\/a>/g) ?? []).length >= 40, "home missing explicit GenRank.com link labels adjacent to apps");
+const bag = home.slice(home.indexOf('<section class="module" id="bag">'), home.indexOf('<section class="module" id="phone">'));
 for (const id of ["depart-date", "bag-ics", "bag-copy", "bag-share", "bag-flip", "monday-next", "bag-items"]) expect(bag.includes(`id="${id}"`), `bag is missing #${id} in the first HTML`);
 expect(!/ hidden| disabled/.test(bag), "bag has a hidden or disabled control in the first HTML");
-for (const file of ["robots.txt", "sitemap.xml", "assets/style.css", "assets/mobile.css", "data/dataset.json", "data/status.json", "data/audit.json"]) expect(fs.existsSync(path.join(DIST, file)), `missing dist/${file}`);
+for (const file of ["robots.txt", "sitemap.xml", "data/dataset.json", "data/status.json", "data/audit.json"]) expect(fs.existsSync(path.join(DIST, file)), `missing dist/${file}`);
 
 const readme = read(ROOT, "README.md");
 for (const copy of Object.values(STATE_COPY)) expect(readme.includes(copy), `README does not list the message "${copy}"`);
