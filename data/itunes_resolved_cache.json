@@ -213,20 +213,6 @@
     ],
     "price_label": "Free"
   },
-  "us::Zelle": {
-    "track_id": "351727428",
-    "track_name": "Venmo",
-    "seller": "The Delancey Corporation, LLC",
-    "bundle_id": "net.kortina.labs.Venmo",
-    "icon_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/f7/85/a5f785df-0d21-827f-fd80-9f526d654762/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/100x100bb.jpg",
-    "store_url": "https://apps.apple.com/us/app/venmo/id351727428?uo=4",
-    "rating": 4.8,
-    "rating_count": 15476623,
-    "languages": [
-      "EN"
-    ],
-    "price_label": "Free"
-  },
   "kr::번개장터": {
     "track_id": "395672275",
     "track_name": "번개장터",

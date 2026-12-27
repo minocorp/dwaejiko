@@ -69,6 +69,7 @@ KNOWN_TRACK_IDS = {
 WEB_ONLY_BRANDS = {
     ("us", "FreeTaxUSA"),
     ("us", "Google Flights"),
+    ("us", "Zelle"),
     ("jp", "ゲオオンラインストア"),
     ("jp", "にこスマ"),
 }
@@ -242,7 +243,11 @@ def batch_lookup_kr(track_ids: list[str], kr_cache: dict[str, dict]) -> dict[str
 def main() -> int:
     snap = json.loads(SNAPSHOT_PATH.read_text(encoding="utf-8"))
     raw_cache = json.loads(ITUNES_CACHE_PATH.read_text(encoding="utf-8")) if ITUNES_CACHE_PATH.exists() else {}
-    cache = {k: v for k, v in raw_cache.items() if v is not None}
+    cache = {
+        k: v
+        for k, v in raw_cache.items()
+        if v is not None and tuple(k.split("::", 1)) not in WEB_ONLY_BRANDS
+    }
     save_cache(cache)
 
     primaries = []
