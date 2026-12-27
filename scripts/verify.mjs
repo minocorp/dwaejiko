@@ -83,6 +83,12 @@ const jtb = dataset.categories.find((c) => c.key === "services-travel-booking")?
 if (!jtb || jtb.track_id !== "429610795") errors.push(`JTB track_id mismatch: got ${jtb?.track_id}`);
 const secondhandFb = dataset.categories.find((c) => c.key === "software-ecommerce-secondhand")?.ja?.kr_fallback;
 if (secondhandFb?.track_id === "535886823") errors.push("Secondhand fallback still matched Google Chrome!");
+const zelle = dataset.categories
+  .find((c) => c.key === "services-financial-payments")
+  ?.en?.top5?.find((x) => x.name === "Zelle");
+if (!zelle || !zelle.web_only || zelle.store_url.includes("351727428")) {
+  errors.push(`Zelle entry mismatch: ${JSON.stringify(zelle)}`);
+}
 for (const c of dataset.categories) {
   for (const side of ["ko", "ja", "en"]) {
     const a = c[side];

@@ -397,10 +397,10 @@
             "rank": 5,
             "name": "Zelle",
             "genrank_url": "https://www.genrank.com/en-us/e/zelle",
-            "web_only": false,
-            "itunes_found": true,
-            "blocked_in_kr": true,
-            "store_url": "https://apps.apple.com/us/app/venmo/id351727428?uo=4"
+            "web_only": true,
+            "itunes_found": false,
+            "blocked_in_kr": null,
+            "store_url": ""
           }
         ]
       }
