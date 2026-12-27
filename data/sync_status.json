@@ -1,0 +1,48 @@
+{
+  "state": "ok",
+  "checked_at": "2026-12-27T03:11:40Z",
+  "editions": {
+    "ko": "2026-12-20",
+    "ja": "2026-11-29",
+    "en": "2026-11-29"
+  },
+  "next_monday_check": "2026-12-28",
+  "locales": {
+    "ko": {
+      "status": "ok",
+      "week": "2026-12-20"
+    },
+    "ja": {
+      "status": "ok",
+      "week": "2026-11-29"
+    },
+    "en": {
+      "status": "ok",
+      "week": "2026-11-29"
+    }
+  },
+  "weekly_diffs": [
+    {
+      "key": "services-financial-banks",
+      "side": "ko",
+      "week": "2026-12-20",
+      "before": "토스뱅크",
+      "after": "카카오뱅크"
+    },
+    {
+      "key": "software-lifestyle-translation",
+      "side": "ko",
+      "week": "2026-12-20",
+      "before": "Google Translate",
+      "after": "파파고"
+    },
+    {
+      "key": "software-productivity-storage",
+      "side": "ko",
+      "week": "2026-12-20",
+      "before": "Google Drive",
+      "after": "OneDrive"
+    }
+  ],
+  "message": "한국 2026-12-20, 일본 2026-11-29, 미국 2026-11-29 측정 주까지 반영"
+}
