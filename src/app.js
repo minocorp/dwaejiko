@@ -1,7 +1,7 @@
 import { isSoundOn, playBreaker, playFlap, tuneMains, turnSoundOff, turnSoundOn } from "./audio.js";
 import { mountCircuit } from "./circuit.js";
-import { FILTERS, PHONES, PLACES, askAgain, blockedNames, bypassOf, clockDay, dayPlan, inspectAnswer, nextMonday, slotsOf, tally } from "./model.js";
-import { answerReport, dayWire, flap, headline, mondayLog, panel, phoneVerdict, quickTests, rack, readout, sourcePlate, volts } from "./parts.js";
+import { FILTERS, PHONES, PLACES, askAgain, blockedNames, bypassOf, clockDay, dayPlan, nextMonday, slotsOf, tally } from "./model.js";
+import { dayWire, flap, headline, mondayLog, panel, phoneVerdict, quickTests, rack, readout, sourcePlate, volts } from "./parts.js";
 import { bagRow, bagTitle, buildCalendar, checklist, countdown, daysLeft, drawCard, readBag, readChanges, saveBag, saveFile, tripHash } from "./retention.js";
 import data from "./snapshot.js";
 import { STATE_COPY, copyText, watchLatest } from "./status.js";
@@ -68,10 +68,6 @@ export default function start(initial) {
     press("[data-phone]", ({ phone }) => phone === state.phone);
   }
 
-  function showReport() {
-    if ($("paste")) paint("report", answerReport(inspectAnswer($("paste").value, data.categories, dest(), data.aliases), dest()));
-  }
-
   function showBag() {
     const other = bag.trip === "jp" ? "us" : "jp";
     paint("bag-items", bag.items.map((key) => bagRow(find(key), bag.trip, bag.done.includes(key))).join("") || "<li>가방이 비었습니다. 아래 분전반에서 +가방을 누르세요.</li>");
@@ -111,7 +107,6 @@ export default function start(initial) {
     showBench();
     showPanel();
     showPhone();
-    showReport();
     showBag();
   }
 
@@ -176,13 +171,6 @@ export default function start(initial) {
 
   const ask = () => copyText(askAgain(dest(), [find(state.key).short_ko], blockedNames(find(state.key), dest())), $("bench-note"), "문장을 복사했습니다. 쓰던 AI 대화창에 붙여 넣으세요.");
 
-  function askAboutPaste() {
-    const { found } = inspectAnswer($("paste").value, data.categories, dest(), data.aliases);
-    const topics = [...new Set(found.map(({ cat }) => cat.short_ko))];
-    const banned = found.filter(({ slot }) => slot.state === "blocked").map(({ slot }) => slot.name);
-    copyText(askAgain(dest(), topics.length ? topics : ["여행"], banned), $("reask-note"), "문장을 복사했습니다. 쓰던 AI 대화창에 붙여 넣으세요.");
-  }
-
   function search(query, filter = state.filter) {
     Object.assign(state, { query, filter });
     $("search").value = query;
@@ -214,10 +202,6 @@ export default function start(initial) {
       setPlace(PHONES[phone].place);
       showPhone();
       circuit.rest();
-    },
-    sample: ({ sample }) => {
-      $("paste").value = data.samples[sample].text;
-      showReport();
     },
     accept: () => {
       readChanges(data, bag).accept();
@@ -263,8 +247,6 @@ export default function start(initial) {
   on("card-close", "click", () => $("card").close());
   on("card-save", "click", async () => saveFile(await cardFile(), `dwaejiko-${dest()}.png`));
   on("card-share", "click", shareCard);
-  on("paste", "input", showReport);
-  on("reask", "click", askAboutPaste);
   on("depart-date", "change", ({ target }) => {
     bag.date = target.value;
     keepBag();
@@ -295,7 +277,6 @@ export default function start(initial) {
       showBench();
       showPanel();
       showPhone();
-      showReport();
       showBag();
       circuit.rest();
     }

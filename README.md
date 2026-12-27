@@ -1,16 +1,15 @@
 # 돼지코 DWJ-220
 
-출국 전날 밤, 한국 앱 플러그를 도쿄 100V·뉴욕 120V 콘센트에 꽂아 보고 끊기는 앱을 한국 계정으로 받을 수 있는 앱으로 바꾸는 웹 도구입니다.
+출국 전날 밤, 한국 앱 플러그를 도쿄 100V·뉴욕 120V 콘센트에 직접 꽂아 보고 끊기는 앱을 한국 계정으로 받을 수 있는 앱으로 갈아끼우는 물리 변압 벤치입니다.
 
-- 열기: https://dwaejiko.minocorp.io (예시 페이지: [/swap/services-financial-payments/](https://dwaejiko.minocorp.io/swap/services-financial-payments/), [/q/digital-payment-services-ja/](https://dwaejiko.minocorp.io/q/digital-payment-services-ja/), [/data/](https://dwaejiko.minocorp.io/data/))
+- 열기: https://dwaejiko.minocorp.io (개별 회로 예시: [/swap/services-financial-payments/](https://dwaejiko.minocorp.io/swap/services-financial-payments/), 질문 원문 감사 예시: [/q/digital-payment-services-ja/](https://dwaejiko.minocorp.io/q/digital-payment-services-ja/), 비교표: [/data/](https://dwaejiko.minocorp.io/data/))
 - 43초 영상: https://www.youtube.com/watch?v=N8_nA6q5PdU
 - **출처: GenRank.com** (한국 `2026-12-20`, 일본·미국 `2026-11-29` 측정 주), 설치 여부는 Apple App Store 한국 스토어 조회
 
-핵심 기능 4가지:
-- **물리 플러그·케이블 변압 벤치 (`/`):** 220V 플러그를 끌어 100V·120V 콘센트에 꽂으면 차단된 앱에서 케이블이 끊어지고 불꽃이 튀며, 한국 계정 대안(`#3 Wise` 등)에 꽂으면 50Hz 험이 화음으로 풀립니다.
-- **출국 가방·D-day `.ics`·월요일 변동 추적 (`/#bag`):** 출국 전날 밤 8시 캘린더 알림과 `localStorage`+링크 저장, 매주 월요일 GenRank·앱스토어 변동 비교.
-- **AI 답변 원문 56편 감사 (`/#audit`)와 추천문 붙여넣기 검산 (`/#ai-paste-audit`):** AI 답변 속 차단 앱에 줄을 긋고 "차단 앱 빼고 다시 묻기" 문장을 만듭니다.
-- **내 폰 홈화면 꽂아보기 (`/#phone`):** 12개 한국 앱이 현지 앱으로 뒤집히고 공항→호텔 24시간 단선 순서와 1080×1350 PNG 처방전 카드를 만듭니다.
+핵심 경험:
+- **물리 플러그·케이블 변압 벤치 (`/`):** 220V 플러그를 끌어 100V·120V 1~5위 콘센트에 꽂으면 한국 앱스토어에 없는 앱에서 고무 케이블이 끊어지고 불꽃이 튀며, 한국 계정 대안(`#3 Wise` 등)에 꽂으면 50Hz 전원 험이 화음으로 풀립니다.
+- **내 출국 가방·D-day `.ics`·월요일 변동 추적 (`/#bag`):** 첫 화면에 바로 열린 가방에 앱을 담고 출국일을 넣으면 전날 밤 8시 캘린더 알림(`.ics`)과 `localStorage`+링크 저장, 매주 월요일 GenRank·앱스토어 변동 비교가 작동합니다.
+- **내 폰 홈화면 꽂아보기 (`/#phone`):** 쓰는 한국 앱만 켜 두고 도쿄 100V에 꽂으면 12개 앱이 뒤집히며 공항에서 호텔까지 24시간 단선 순서와 1080×1350 PNG 처방전 카드를 만듭니다.
 
 <img src="docs/phone.png" width="220" alt="휴대폰 첫 화면"> <img src="docs/desktop.png" width="600" alt="PC 첫 화면">
 
@@ -52,25 +51,64 @@ bun run audit:phone
 
 ## 데이터에서 찾은 것
 
-1. **차단 앱을 권한 AI 답변 48편 중 경고는 0편.** 일본어 질문 10개에 AI 6곳이 낸 답변 원문 56편을 읽었습니다. 48편(85.7%)이 한국 앱스토어에 없는 앱을 권했고, 해외 계정에서 못 받는다거나 한국어가 없다고 적은 답변은 없습니다. 일본 번호나 신분증이 필요한 앱을 권한 38편 중 그 조건을 적은 답변도 0편, 7편은 일본 앱스토어 주소를 그대로 인용했습니다. 근거: [스마트폰 결제](https://www.genrank.com/ja-jp/q/digital-payment-services-ja), [중고거래](https://www.genrank.com/ja-jp/q/ecommerce-best-general-2-ja), [만화 앱](https://www.genrank.com/ja-jp/q/apps-reading-manga-ja) 등 질문 10개, `2026-11-29`.
-2. **3박4일은 6/7 통과, 살기 시작하면 0/11.** 한국 앱스토어 설치, 한국어, 현지 인증 없음을 모두 넘은 도쿄 1위 앱은 단기여행 85.7%(6/7), 핵심생활 0.0%(0/11)입니다. 뉴욕 핵심생활은 45.5%(5/11). 근거: [지도](https://www.genrank.com/ja-jp/c/software-lifestyle-navigation), [은행](https://www.genrank.com/ja-jp/c/services-financial-banks), `2026-11-29`.
-3. **한국 회사가 만든 해외 1위도 한국 계정에는 막힘.** 도쿄 웹툰 1위 ピッコマ(카카오)와 3위 LINEマンガ(네이버)를 포함해 1~5위가 모두 차단이고, 뉴욕 1위 WEBTOON(네이버)은 한국어가 있는데도 차단입니다. 근거: [도쿄 웹툰](https://www.genrank.com/ja-jp/c/software-entertainment-webtoon), [뉴욕 웹툰](https://www.genrank.com/en-us/c/software-entertainment-webtoon), `2026-11-29`.
+1. **3박4일은 6/7 통과, 살기 시작하면 0/11 전멸.** 한국 앱스토어 설치, 한국어, 현지 인증 없음을 모두 넘은 도쿄 1위 앱은 단기여행 85.7%(6/7), 핵심생활 0.0%(0/11)입니다. 지리적으로 10배 가까운 도쿄의 장벽이 뉴욕 핵심생활(45.5%, 5/11)보다 훨씬 높습니다. 근거: [지도](https://www.genrank.com/ja-jp/c/software-lifestyle-navigation), [은행](https://www.genrank.com/ja-jp/c/services-financial-banks), `2026-11-29`.
+2. **한국 회사가 만든 해외 1위도 한국 계정에는 막힘.** 도쿄 웹툰 1위 ピッコマ(카카오)와 3위 LINEマンガ(네이버)를 포함해 1~5위가 모두 차단이고, 뉴욕 1위 WEBTOON(네이버)은 한국어가 있는데도 차단입니다. 근거: [도쿄 웹툰](https://www.genrank.com/ja-jp/c/software-entertainment-webtoon), [뉴욕 웹툰](https://www.genrank.com/en-us/c/software-entertainment-webtoon), `2026-11-29`.
+3. **차단 앱을 권한 AI 답변 48편 중 경고는 0편.** 일본어 질문 10개에 AI 6곳이 낸 답변 원문 56편 중 48편(85.7%)이 한국 앱스토어 차단 앱을, 38편이 일본 번호나 재류카드 필수 앱을 권했지만 경고는 모두 0편이었고 7편은 일본 앱스토어 주소를 직접 인용했습니다. 근거: [스마트폰 결제](https://www.genrank.com/ja-jp/q/digital-payment-services-ja), [중고거래](https://www.genrank.com/ja-jp/q/ecommerce-best-general-2-ja), [만화 앱](https://www.genrank.com/ja-jp/q/apps-reading-manga-ja), `2026-11-29`.
 4. **한국 1위 32개 중 20개(62.5%)는 도쿄와 뉴욕 10위 안에 없음.** 핵심생활은 10/11(90.9%). 도쿄에서 막힌 14개 중 11개는 2~5위에 대안이 있지만 그중 9개(81.8%)는 한국어가 없습니다. 공통 카테고리 76개로 넓히면 한국과 일본은 68개(89.5%), 한국과 미국은 63개(82.9%)의 1위가 다릅니다.
 
-AI 모델별로 1~5위 앱을 말할 때 차단 앱이 섞인 비율은 GPT-6 Luna 78.7%(48/61), Gemini 3.5 Flash-Lite 77.6%(59/76), Google AI Overviews 75.6%(59/78), Claude Haiku 5.5 74.4%(64/86), Google AI Mode 72.7%(48/66), Yahoo! JAPAN Agent i 67.4%(31/46)입니다.
+모델별 1~5위 차단 앱 추천 비율: GPT-6 Luna 78.7%(48/61), Gemini 3.5 Flash-Lite 77.6%(59/76), Google AI Overviews 75.6%(59/78), Claude Haiku 5.5 74.4%(64/86), Google AI Mode 72.7%(48/66), Yahoo! JAPAN Agent i 67.4%(31/46).
 
 ## 심사 항목마다 볼 곳
 
 | 항목 | 화면 | 코드 |
 |---|---|---|
-| 독창성 | 첫 화면 벤치. 플러그를 끌어 꽂으면 케이블이 끊기거나 이어지고, 50Hz 험이 화음으로 풀림 | `src/circuit.js` `mountCircuit`, `src/audio.js` `playSnapSpark` `playPlugConnect` |
-| 데이터의 새 쓰임 | AI 답변 원문 감사 `/#audit`, 질문마다 `/q/{slug}/` | `scripts/audit_answers.py` `read_answers` `survival`, `src/home.mjs` `findings`, `src/pages.mjs` `questionPage` |
-| 사용자와 문제 | 첫 줄, 출국 가방, D-day, 월요일 변동 추적 `/#bag` | `src/home.mjs` `homePage` `bagBay`, `src/retention.js` `readChanges` |
-| 핵심 기능 | 우회 꽂기, App Store 열기, 가방 담기, AI에게 되묻기, 내 폰 꽂아보기, 받은 답변 검산 | `src/model.js` `bypassOf` `inspectAnswer` `askAgain`, `src/parts.js` `readout`, `src/retention.js` `buildCalendar` `drawCard` |
-| 디자인과 만듦새 | 첫 HTML 핵심 `<style>` + `style.css` + `mobile.css`, 아래 휴대폰 실측 | `src/style.css`, `src/mobile.css`, `scripts/phone_audit.mjs` |
-| 검색 노출 | `/`, `/jp/`, `/us/`, `/data/`, `/guide/`, `/swap/{key}/` 32쪽, `/q/{slug}/` 10쪽. 제목, 설명, 공유 그림이 모두 다름 | `src/build.mjs` `build`, `src/layout.mjs` `layout`, `src/pages.mjs`, `scripts/gen_og.mjs`, `scripts/verify.mjs` |
-| GenRank.com 연결 | 순위, 앱, 질문 옆 링크와 측정 주 | `src/parts.js` `rack` `breaker`, `src/model.js` `rankingOf` `weekOf`, `.github/workflows/weekly-sync.yml` |
-| 안정성 | 측정 주 아래 상태 줄, 검색 결과 없음 상자 | `src/status.js` `STATE_COPY` `checkLatest`, `scripts/verify.mjs` 키 검사 |
+| 독창성 | 첫 화면 변압 벤치(플러그 끌기, 단선 불꽃, 50Hz 화음) + 내 폰 홈화면 뒤집기 | `src/circuit.js` `mountCircuit`, `src/audio.js` `playSnapSpark` `playPlugConnect` |
+| 데이터의 새 쓰임 | 3박4일 vs 핵심생활 0/11, 한국산 역차단, AI 원문 0/48 `/#audit`, 질문 10쪽 `/q/{slug}/` | `scripts/audit_answers.py` `read_answers` `survival`, `src/home.mjs` `findings`, `src/pages.mjs` `questionPage` |
+| 사용자와 문제 | 첫 줄, 첫 화면 상시 출국 가방, D-day `.ics`, 매주 월요일 변동 추적 `/#bag` | `src/home.mjs` `homePage` `bagBay`, `src/retention.js` `readChanges` `buildCalendar` |
+| 핵심 기능 | 우회 꽂기, App Store 열기, 가방 담기, AI에게 되묻기, 내 폰 꽂아보기, 처방전 PNG 카드 | `src/model.js` `bypassOf` `askAgain`, `src/parts.js` `readout`, `src/retention.js` `drawCard` |
+| 디자인과 만듦새 | 모든 페이지 첫 HTML `<style>`에 압축 CSS 전부 인라인 + 아래 휴대폰 실측 | `src/style.css`, `src/mobile.css`, `scripts/phone_audit.mjs` |
+| 검색 노출 | `/`, `/jp/`, `/us/`, `/data/`, `/guide/`, `/swap/{key}/` 32쪽, `/q/{slug}/` 10쪽. 페이지마다 고유 제목·설명·OG | `src/build.mjs` `build`, `src/layout.mjs` `layout`, `src/pages.mjs`, `scripts/gen_og.mjs`, `scripts/verify.mjs` |
+| GenRank.com 연결 | 모든 순위·앱·가방·분전반·질문 옆 `GenRank.com` 딥링크와 측정 주 | `src/parts.js` `rack` `breaker` `sourcePlate`, `src/retention.js` `bagRow`, `.github/workflows/weekly-sync.yml` |
+| 안정성 | 측정 주 아래 상태 줄, 검색 결과 없음 상자, `?state=empty|slow|error` 미리보기 | `src/status.js` `STATE_COPY` `checkLatest`, `scripts/verify.mjs` |
+
+## 디자인·SEO·오류 처리 실제 코드 발췌
+
+디자인과 휴대폰 규칙(`src/style.css`, `src/mobile.css` — 빌드 시 47개 페이지 첫 HTML `<style>`에 전부 인라인):
+
+```css
+:root { --chassis: #F4F3EE; --well: #FFFFFF; --ink: #141413; --muted: #5C5B56; --led-red: #D92D20; --led-amber: #B45309; --led-green: #067647; --sans: "DWJ Sans", Pretendard, sans-serif; }
+@media (max-width: 899px) { .bench { grid-template-columns: 74px minmax(0, 1fr); } .bag-link { position: fixed; inset: auto 0 0; min-height: 48px; } #phone, #bag { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .wrap { padding-inline: 16px; } .volt button { min-height: 46px; } .bench .acts { display: grid; grid-template-columns: 1fr 1fr; } }
+```
+
+페이지별 고유 제목·설명·공유 그림(`src/pages.mjs` `swapPage`, `questionPage`):
+
+```js
+export function swapPage(site, cat) {
+  return layout(site, { path: `/swap/${cat.key}/`, title: `${cat.short_ko}: ${cat.ko.name} → 도쿄 ${cat.ja.name}, 뉴욕 ${cat.en.name} | 돼지코`, description: `${cat.name_ko} 한국 1위 ${cat.ko.name}...`, og: `swap-${cat.key}`, ... });
+}
+export function questionPage(site, question) {
+  return layout(site, { path: `/q/${question.slug}/`, title: `“${title}” AI 답변 ${total}편, 한국 계정 경고 ${warned}편 | 돼지코`, description: `일본어 질문 “${question.text}”에 AI ${total}곳이 답한 원문...`, og: `q-${question.slug}`, ... });
+}
+```
+
+빈 결과·1.2초 지연·오프라인·서버 오류·월요일 갱신 실패 처리(`src/status.js`):
+
+```js
+const SLOW_MS = 1200;
+const GIVE_UP_MS = 8000;
+async function checkLatest(current, onUpdate) {
+  showState("checking");
+  const slow = setTimeout(showState, SLOW_MS, "slow");
+  try {
+    const status = await readJson("/data/status.json");
+    const changed = status.checked_at !== current.status.checked_at;
+    if (changed) onUpdate({ ...(await readJson("/data/dataset.json")), status });
+    showState(status.state === "degraded" ? "degraded" : changed ? "updated" : "ok");
+  } catch { showState(navigator.onLine ? "error" : "offline"); }
+  finally { clearTimeout(slow); }
+}
+```
 
 ## 잘 안 될 때 화면에 나오는 말
 
@@ -93,15 +131,15 @@ AI 모델별로 1~5위 앱을 말할 때 차단 앱이 섞인 비율은 GPT-6 Lu
 
 ## 휴대폰 실측
 
-`scripts/phone_audit.mjs`가 `/`, `/data/`, `/guide/`, `/swap/services-financial-payments/`, `/q/digital-payment-services-ja/`를 폭 6가지로 열어 잰 값입니다. 누를 수 있는 것마다 가운데에서 위아래 21px 지점을 실제로 짚어 확인합니다. 꽂기, 끌기, 키보드, 가방 등 조작 11가지와 장애 14가지도 함께 통과했고 콘솔 오류는 0건입니다.
+`scripts/phone_audit.mjs`가 `/`, `/data/`, `/guide/`, `/swap/services-financial-payments/`, `/q/digital-payment-services-ja/`를 폭 6가지로 열어 잰 값입니다. 누를 수 있는 것마다 가운데에서 위아래 21px 지점을 실제로 짚어 확인합니다. 조작 10가지와 장애 14가지도 함께 통과했고 콘솔 오류는 0건입니다.
 
 | 화면 폭 | 가로 넘침 | 깨진 이미지 | 잘린 글자 | 눌리는 높이 44px 미만 |
 |---:|---:|---:|---:|---:|
-| 320px | 0px | 0개 | 0개 | 566개 중 0개 |
-| 360px | 0px | 0개 | 0개 | 591개 중 0개 |
-| 390px | 0px | 0개 | 0개 | 591개 중 0개 |
-| 430px | 0px | 0개 | 0개 | 591개 중 0개 |
-| 768px | 0px | 0개 | 0개 | 591개 중 0개 |
+| 320px | 0px | 0개 | 0개 | 558개 중 0개 |
+| 360px | 0px | 0개 | 0개 | 583개 중 0개 |
+| 390px | 0px | 0개 | 0개 | 583개 중 0개 |
+| 430px | 0px | 0개 | 0개 | 583개 중 0개 |
+| 768px | 0px | 0개 | 0개 | 583개 중 0개 |
 | 1280px | 0px | 0개 | 0개 | 마우스 화면 |
 
 | 390×844 첫 화면 | y 시작 | y 끝 | 높이 |
@@ -111,12 +149,12 @@ AI 모델별로 1~5위 앱을 말할 때 차단 앱이 섞인 비율은 GPT-6 Lu
 | 한 줄 설명 | 112 | 155 | 43 |
 | 전압 스위치 | 169 | 223 | 54 |
 | 측정 주와 출처 | 231 | 275 | 44 |
-| 한국 앱 플러그 | 293 | 366 | 73 |
-| 콘센트 1위 | 378 | 428 | 50 |
-| 콘센트 3위 | 478 | 528 | 50 |
-| 콘센트 5위 | 578 | 628 | 50 |
-| 판정 문장 | 651 | 675 | 24 |
-| 우회 단추 | 728 | 774 | 46 |
+| 한국 앱 플러그 | 293 | 382 | 89 |
+| 콘센트 1위 | 394 | 444 | 50 |
+| 콘센트 3위 | 494 | 544 | 50 |
+| 콘센트 5위 | 594 | 644 | 50 |
+| 판정 문장 | 667 | 691 | 24 |
+| 우회 단추 | 744 | 790 | 46 |
 | 가방 바 | 796 | 844 | 48 |
 
 ## 글꼴과 도구

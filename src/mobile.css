@@ -49,9 +49,9 @@
   .lead, .rope { stroke-width: 6; }
   .bench .readout { margin-top: 0; padding: 11px 13px 15px; }
   .module { margin-top: 52px; padding-top: 26px; }
-  #phone, #ai-paste-audit, #bag { grid-template-columns: minmax(0, 1fr); }
+  #phone, #bag { grid-template-columns: minmax(0, 1fr); }
   .phone { width: calc(100% - 18px); max-width: 360px; margin: 9px auto 34px; }
-  .paste-out, .bag-list, .monday { margin-top: 28px; }
+  .bag-list, .monday { margin-top: 28px; }
   .bag-day { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 0 16px; }
   .bag-day output { grid-row: span 2; align-self: stretch; display: grid; place-content: center; font-size: 34px; }
   .bag-day label { margin-top: 0; }

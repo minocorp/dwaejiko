@@ -1,8 +1,8 @@
-import { FILTERS, PHONES, PLACES, STARTER_BAG, appOf, dayPlan, funnel, inspectAnswer, outcomeOf, percent, slotsOf, stateOf, tally } from "./model.js";
-import { answerReport, bench, dayWire, esc, flap, lamp, mondayLog, name, out, panel, phoneVerdict, resultChip, week } from "./parts.js";
+import { FILTERS, PHONES, PLACES, STARTER_BAG, appOf, dayPlan, funnel, outcomeOf, percent, slotsOf, stateOf, tally } from "./model.js";
+import { bench, dayWire, esc, flap, lamp, mondayLog, name, out, panel, phoneVerdict, resultChip, week } from "./parts.js";
 import { bagRow, bagTitle, starterBag } from "./retention.js";
 import { emptyCircuit, statusBar } from "./status.js";
-import { hero, lampBoard, layout, live, modelBars, plain, ref } from "./layout.mjs";
+import { hero, lampBoard, layout, live, modelBars, ref } from "./layout.mjs";
 
 const MAKERS = { "ピッコマ": "카카오", "LINEマンガ": "네이버", WEBTOON: "네이버" };
 
@@ -27,31 +27,6 @@ function phoneBay(cats) {
   <dialog class="card" id="card" aria-label="처방전 카드"><canvas id="card-canvas" width="1080" height="1350" role="img" aria-label="내 폰 변압 처방전"></canvas><div class="acts"><button type="button" class="key go" id="card-save">PNG 저장</button><button type="button" class="key" id="card-share">일행에게 보내기</button><button type="button" class="key" id="card-close">닫기</button></div></dialog>
 </section>`;
 }
-
-export function pickSamples(site) {
-  const seen = new Set();
-  return site.audit.transcript_audit.questions
-    .flatMap((question) => question.responses.map((response) => ({ question, response, text: plain(response.excerpt) })))
-    .map((sample) => ({ ...sample, hits: inspectAnswer(sample.text, site.data.categories, "jp", site.aliases).found.filter(({ slot }) => slot.state === "blocked").length }))
-    .sort((a, b) => b.hits - a.hits)
-    .filter(({ question }) => !seen.has(question.category_key) && seen.add(question.category_key))
-    .slice(0, 2)
-    .map(({ question, response, text }) => ({ label: `${response.model_name}, ${site.data.categories.find((cat) => cat.key === question.category_key).short_ko}`, text, slug: question.slug, url: question.genrank_url, week: question.week_start }));
-}
-
-const pasteBay = (site, samples) => `<section class="module" id="ai-paste-audit">
-  <header><h2>AI에게 받은 여행 앱 추천문 바로 검산하기</h2><p>ChatGPT, Claude, Gemini가 준 답을 붙여 넣으면 한국 계정으로 못 받는 앱에 줄을 긋고 대안을 찾습니다.</p></header>
-  <div class="paste-in">
-    <label for="paste">받은 답변</label>
-    <textarea id="paste" rows="7">${esc(samples[0].text)}</textarea>
-    <div class="samples"><span>GenRank에 실린 실제 답변</span>${samples.map((sample, index) => `<button type="button" class="chip" data-sample="${index}">${esc(sample.label)}</button>`).join("")}${out(samples[0].url, "원문")} <span class="num">${esc(samples[0].week)}</span></div>
-  </div>
-  <div class="paste-out">
-    <div id="report" aria-live="polite">${answerReport(inspectAnswer(samples[0].text, site.data.categories, "jp", site.aliases), "jp")}</div>
-    <button type="button" class="key go" id="reask">차단 앱 빼고 AI에게 다시 묻기 문장 복사</button>
-    <div class="note" id="reask-note" role="status"></div>
-  </div>
-</section>`;
 
 function bagBay({ data, status }, trip) {
   const bag = starterBag(trip);
@@ -169,8 +144,8 @@ function findings(site) {
   const by = (key) => cats.find((cat) => cat.key === key);
   const korean = talk.warned_appstore_region + talk.warned_korean_lang;
   return `<section class="module" id="audit">
-  <header><h2>AI 답변 원문 ${talk.total_answers}편에서 드러난 4가지 회로 함정</h2><p>일본어 질문 ${talk.questions_count}개에 AI 6곳이 낸 답변 전문에서 지역 제한, 일본 번호, 한국어 안내 문구를 찾았습니다. 일본에 사는 사람을 두고 쓴 답이라 한국 계정 이야기는 ${korean ? "드뭅니다" : "한 줄도 없습니다"}. <span class="num">${esc(at)}</span> 측정 주, 출처: GenRank.com</p></header>
-  ${silentAnswers(site, by)}${stayCliff(cats, by)}${shutOut(cats, by)}${vanishedLeaders(cats, editions, broad)}
+  <header><h2>도쿄·뉴욕 실측에서 드러난 4가지 회로 함정</h2><p>32회로 한국 앱스토어 실측과 일본어 질문 ${talk.questions_count}개 AI 답변 전문 ${talk.total_answers}편을 대조했습니다. 일본에 사는 사람을 두고 쓴 답이라 한국 계정 이야기는 ${korean ? "드뭅니다" : "한 줄도 없습니다"}. <span class="num">${esc(at)}</span> 측정 주, 출처: GenRank.com</p></header>
+  ${stayCliff(cats, by)}${shutOut(cats, by)}${silentAnswers(site, by)}${vanishedLeaders(cats, editions, broad)}
 </section>`;
 }
 
@@ -193,7 +168,7 @@ export function homePage(site) {
     og: "home",
     active: "home",
     schema: { "@type": "WebApplication", name: "돼지코", applicationCategory: "TravelApplication", operatingSystem: "Web", offers: { "@type": "Offer", price: 0, priceCurrency: "KRW" } },
-    main: `${hero(cats, "jp", "출국 전날, 한국 앱 플러그를 도쿄 100V·뉴욕 120V 콘센트에 직접 꽂아 보고 끊긴 회로를 대안 앱으로 우회합니다.")}${statusBar(site.data.editions)}${bench(cats, first, "jp", true)}${bagBay(site, "jp")}${findings(site)}${pasteBay(site, site.samples)}${phoneBay(cats)}${panelBay(cats, "jp", new Set(STARTER_BAG))}`,
+    main: `${hero(cats, "jp", "출국 전날, 한국 앱 플러그를 도쿄 100V·뉴욕 120V 콘센트에 직접 꽂아 보고 끊긴 회로를 대안 앱으로 우회합니다.")}${statusBar(site.data.editions)}${bench(cats, first, "jp", true)}${bagBay(site, "jp")}${phoneBay(cats)}${findings(site)}${panelBay(cats, "jp", new Set(STARTER_BAG))}`,
     live: live("jp", first.key),
   });
 }

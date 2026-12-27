@@ -64,7 +64,7 @@ export function headline(cats, place) {
 }
 
 export const sourcePlate = (cat, cats) => `${icon(cat.ko, 60)}
-  <div class="source-name"><strong>${name(cat.ko.name)}</strong><span>한국 ${esc(cat.short_ko)} 1위</span><span>${out(cat.ko.genrank_url, "GenRank")} ${week(cat, "kr")}</span></div>
+  <div class="source-name"><strong>${name(cat.ko.name)}</strong><span>한국 ${esc(cat.short_ko)} 1위</span><span>${out(cat.ko.genrank_url, "GenRank.com")} ${week(cat, "kr")}</span></div>
   <label class="pick"><span>다른 한국 앱 꽂기</span><select id="pick">${Object.entries(CIRCUITS)
     .map(([title, keys]) => {
       const members = cats.filter((item) => keys.includes(item.key));
@@ -86,7 +86,7 @@ export const rack = (cat, place, live = true) =>
       const face = `${socket(place)}<span class="num">#${slot.rank}</span><strong>${name(slot.name)}</strong>${known ? tag(slot.state) : ""}`;
       return `<li class="outlet" data-rank="${slot.rank}" data-state="${slot.state}">
         ${live ? `<button type="button" class="outlet-key" data-plug="${slot.rank}">${face}</button>` : `<div class="outlet-key">${face}</div>`}
-        ${out(slot.genrank_url, "GenRank", "outlet-link")}
+        <a class="outlet-link" href="${esc(slot.genrank_url)}" target="_blank" rel="noopener" aria-label="${esc(slot.name)} GenRank.com 순위">GenRank.com</a>
       </li>`;
     })
     .join("");
@@ -163,7 +163,7 @@ export function breaker(cat, place, packed) {
   const app = appOf(cat, place);
   return `<li class="breaker" data-lamp="${STATES[stateOf(app)].lamp}">
     <a class="breaker-line" href="/swap/${esc(cat.key)}/" data-load="${esc(cat.key)}"><i class="lever"></i><span class="breaker-kind">${esc(cat.short_ko)}</span><span class="breaker-apps">${name(cat.ko.name)} → <b>${name(app.name)}</b></span>${resultChip(cat, place)}</a>
-    <span class="breaker-tools">${week(cat, place)}${out(rankingOf(cat, place), "GenRank")}<a class="link" href="/swap/${esc(cat.key)}/">상세</a><button type="button" class="add" data-pack="${esc(cat.key)}" aria-pressed="${packed}">${packed ? "담김" : "+가방"}</button></span>
+    <span class="breaker-tools">${week(cat, place)}${out(rankingOf(cat, place), "GenRank.com")}<a class="link" href="/swap/${esc(cat.key)}/">상세</a><button type="button" class="add" data-pack="${esc(cat.key)}" aria-pressed="${packed}">${packed ? "담김" : "+가방"}</button></span>
   </li>`;
 }
 
@@ -217,17 +217,4 @@ export function mondayLog({ categories, editions, status }, changes, monday) {
     ${changes.length ? `<ul>${changes.map(({ key, was, is }) => `<li><b>${esc(find(key).short_ko)}</b> ${name(was)} → ${name(is)}</li>`).join("")}</ul><button type="button" class="key small" data-accept>확인함</button>` : ""}
     <h4>지난주와 1위가 바뀐 회로 ${status.weekly_diffs.length}개</h4>
     <ul>${status.weekly_diffs.map(({ key, side, week: at, before, after }) => `<li>${out(find(key).genrank_category_urls[side], esc(find(key).short_ko))} ${name(before)} → <b>${name(after)}</b> <span class="num">${esc(at)}</span></li>`).join("") || "<li>이번 주에는 그대로입니다.</li>"}</ul>`;
-}
-
-export function answerReport({ parts, found }, place) {
-  const language = parts.some(({ text }) => /[\u3040-\u30ff]/.test(text)) ? "ja" : "ko";
-  if (!found.length) return `<p class="report-none" role="status">${PLACES[place].city} 32회로 1~5위에 있는 앱 이름이 이 글에는 없습니다. 앱 이름이 들어간 문단을 붙여 넣어 주세요.</p>`;
-  const cut = found.filter(({ slot }) => slot.state === "blocked");
-  const locked = found.filter(({ slot, cat }) => slot.rank === 1 && appOf(cat, place).local_auth);
-  const fixes = new Map(cut.map(({ cat }) => [cat.key, { cat, bypass: bypassOf(cat, place) }]));
-  return `<p class="report-sum">앱 ${found.length}개 중 ${cut.length ? `<em>${cut.length}개는 한국 앱스토어에 없음</em>` : "차단 앱 없음"}${locked.length ? ` · ${locked.length}개는 현지 번호나 신분증 필요` : ""}</p>
-    <p class="report-text" lang="${language}">${parts.map((part) => (part.slot ? `<mark class="${STATES[part.slot.state].lamp}">${esc(part.text)}</mark>` : esc(part.text))).join("")}</p>
-    <ul class="report-fixes">${[...fixes.values()]
-      .map(({ cat, bypass }) => `<li><span>${esc(cat.short_ko)}</span>${bypass ? `${out(bypass.store_url, `#${bypass.rank} ${name(bypass.name)} 설치`)}${out(bypass.genrank_url, "GenRank")}` : `<a class="link" href="/guide/">1~5위 전멸, 보조 계정 필요</a>`}</li>`)
-      .join("")}</ul>`;
 }

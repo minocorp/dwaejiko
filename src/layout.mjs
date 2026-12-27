@@ -22,7 +22,6 @@ export const SHORT_MODELS = {
   "serpapi/google-ai-overview": "AI Overviews",
   "yahoo-japan/agent-i": "Yahoo!",
 };
-const HEAD_CSS = `@font-face{font-family:"DWJ Sans";src:url("/assets/fonts/dwj-sans-400.woff2") format("woff2");font-weight:400;font-display:swap}@font-face{font-family:"DWJ Sans";src:url("/assets/fonts/dwj-sans-700.woff2") format("woff2");font-weight:700;font-display:swap}:root{color-scheme:light;--chassis:#F4F3EE;--tray:#E9E7DF;--well:#FFFFFF;--groove:#E5E3DC;--edge:#C9C6BA;--ink:#141413;--muted:#5C5B56;--led-red:#D92D20;--led-red-bg:#FEF2F2;--led-amber:#B45309;--led-amber-bg:#FFFBEB;--led-green:#067647;--led-green-bg:#ECFDF3;--sans:"DWJ Sans",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}body{margin:0;background:var(--chassis);color:var(--ink);font:400 15px/1.55 var(--sans);word-break:keep-all}@media (max-width:899px){.bench{grid-template-columns:74px minmax(0,1fr)}#phone,#ai-paste-audit,#bag{grid-template-columns:minmax(0,1fr)}.bag-link{position:fixed;inset:auto 0 0;min-height:48px}}`;
 const HIDE_BROKEN_ICON = `addEventListener("error",({target})=>{if(target.tagName!=="IMG")return;const m=Object.assign(document.createElement("span"),{className:target.className,textContent:target.dataset.mark});m.style.cssText=target.style.cssText;target.replaceWith(m);},true);`;
 
 export const inJapanese = (text) => `<span lang="ja">${esc(text)}</span>`;
@@ -70,9 +69,7 @@ export function layout(site, { path, title, description, og, active, main, schem
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/icon.svg" type="image/svg+xml" />
 <link rel="preconnect" href="https://is1-ssl.mzstatic.com" />
-<style>${HEAD_CSS}</style>
-<link rel="stylesheet" href="/assets/style.css" />
-<link rel="stylesheet" href="/assets/mobile.css" />
+<style>${site.css}</style>
 <script>${HIDE_BROKEN_ICON}</script>
 <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", inLanguage: "ko", url: `${site.url}${path}`, ...schema }).replaceAll("<", "\\u003c")}</script>
 </head>
@@ -86,7 +83,7 @@ export function layout(site, { path, title, description, og, active, main, schem
 <main class="wrap">${main}</main>
 <footer class="wrap foot">
   <p><strong>출처: GenRank.com</strong> 한국 ${esc(site.data.editions.ko)}, 일본 ${esc(site.data.editions.ja)}, 미국 ${esc(site.data.editions.en)} 측정 주. 설치 여부는 Apple App Store 한국 스토어 조회.</p>
-  <nav aria-label="바닥글"><a class="link" href="/jp/">도쿄 100V</a><a class="link" href="/us/">뉴욕 120V</a>${Object.values(PLACES).map(({ locale, country }) => out(`https://www.genrank.com/${locale}`, `GenRank ${country}`)).join("")}${out(FILM, "43초 영상")}${out(site.repo, "GitHub")}</nav>
+  <nav aria-label="바닥글"><a class="link" href="/jp/">도쿄 100V</a><a class="link" href="/us/">뉴욕 120V</a>${Object.values(PLACES).map(({ locale, country }) => out(`https://www.genrank.com/${locale}`, `GenRank.com ${country}`)).join("")}${out(FILM, "43초 영상")}${out(site.repo, "GitHub")}</nav>
 </footer>
 ${live}
 </body>
@@ -95,7 +92,7 @@ ${live}
 }
 
 export const ref = (place, ...cats) =>
-  `<span class="ref">GenRank ${PLACES[place].city}${cats.map((cat) => out(rankingOf(cat, place), esc(cat.short_ko))).join("")}${week(cats[0], place)}</span>`;
+  `<span class="ref">GenRank.com ${PLACES[place].city}${cats.map((cat) => out(rankingOf(cat, place), esc(cat.short_ko))).join("")}${week(cats[0], place)}</span>`;
 
 export const live = (place, key) =>
   `<script type="module">import start from "/assets/app.js"; start(${JSON.stringify({ place, key })});</script>`;

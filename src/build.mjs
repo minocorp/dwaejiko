@@ -1,17 +1,24 @@
 import fs from "node:fs";
 import path from "node:path";
 import { CIRCUITS } from "./model.js";
-import { cityPage, homePage, pickSamples } from "./home.mjs";
+import { cityPage, homePage } from "./home.mjs";
 import { dataPage, guidePage, questionPage, swapPage } from "./pages.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const DIST = path.join(ROOT, "dist");
 const MODULES = ["app.js", "audio.js", "circuit.js", "model.js", "parts.js", "retention.js", "status.js"];
-const STYLES = ["style.css", "mobile.css"];
 const FONTS = ["dwj-sans-400.woff2", "dwj-sans-700.woff2", "OFL.txt"];
 
 const read = (file) => fs.readFileSync(path.join(ROOT, file), "utf-8");
 const readJson = (file) => JSON.parse(read(file));
+const minifyCss = (css) =>
+  css
+    .replace(/\s+/g, " ")
+    .replace(/\s*([{}:;,>~])\s*/g, "$1")
+    .replace(/;}/g, "}")
+    .replace(/@media\(/g, "@media (")
+    .replace(/\)and\(/g, ") and (")
+    .trim();
 
 function write(file, content) {
   const target = path.join(DIST, file);
@@ -63,12 +70,12 @@ export function build() {
   const site = {
     url: (process.env.SITE_URL || "https://dwaejiko.minocorp.io").replace(/\/$/, ""),
     repo: (process.env.REPO_URL || "https://github.com/minocorp/dwaejiko").replace(/\/$/, ""),
+    css: minifyCss(`${read("src/style.css")}\n${read("src/mobile.css")}`),
     data: dataset,
     audit: readJson("data/genrank_audit.json"),
     status: readJson("data/sync_status.json"),
     aliases,
   };
-  site.samples = pickSamples(site);
 
   const pages = {
     "/": homePage(site),
@@ -83,9 +90,8 @@ export function build() {
   fs.rmSync(DIST, { recursive: true, force: true });
   for (const [url, html] of Object.entries(pages)) write(`${url}index.html`, html);
   for (const file of MODULES) write(`assets/${file}`, read(`src/${file}`));
-  for (const file of STYLES) write(`assets/${file}`, read(`src/${file}`));
   for (const file of FONTS) write(`assets/fonts/${file}`, fs.readFileSync(path.join(ROOT, "assets/fonts", file)));
-  write("assets/snapshot.js", `export default ${JSON.stringify({ ...dataset, status: site.status, aliases, samples: site.samples })};\n`);
+  write("assets/snapshot.js", `export default ${JSON.stringify({ ...dataset, status: site.status, aliases })};\n`);
   write("data/dataset.json", JSON.stringify(dataset, null, 2));
   write("data/status.json", JSON.stringify(site.status, null, 2));
   write("data/audit.json", JSON.stringify(site.audit, null, 2));
