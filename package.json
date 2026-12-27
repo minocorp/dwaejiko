@@ -1,16 +1,18 @@
 {
   "name": "dwaejiko",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "Dwaejiko — Convert your Korean phone apps to Tokyo/New York AI #1 apps and check Korea App Store blocks via GenRank.com API v2 + Apple iTunes Lookup API.",
+  "description": "Plug Korean phone apps into Tokyo 100V and New York 120V outlets and see which AI picks the Korean App Store blocks, using GenRank.com rankings and App Store lookups.",
   "scripts": {
     "sync:genrank": "python3 scripts/sync_genrank.py",
     "sync:itunes": "python3 scripts/sync_itunes.py",
+    "sync:audit": "python3 scripts/audit_answers.py",
     "build": "node scripts/build.mjs",
     "og": "node scripts/gen_og.mjs",
     "verify": "node scripts/verify.mjs",
     "build:all": "node scripts/build.mjs && node scripts/gen_og.mjs && node scripts/verify.mjs",
+    "audit:phone": "node scripts/phone_audit.mjs",
     "serve": "python3 -m http.server 4173 -d dist"
   },
   "devDependencies": {

@@ -7,6 +7,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from sync_genrank import describe, read_json, write_status
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 SNAPSHOT_PATH = DATA_DIR / "genrank_snapshot.json"
@@ -192,7 +194,7 @@ def search_itunes_app(country: str, raw_name: str, cache: dict) -> dict | None:
         time.sleep(3.2)
 
     if not ok:
-        return None
+        raise ConnectionError(f"App Store search failed for {raw_name}")
 
     results = data.get("results", [])
     if results:
@@ -224,23 +226,24 @@ def batch_lookup_kr(track_ids: list[str], kr_cache: dict[str, dict]) -> dict[str
         chunk = missing[i : i + 50]
         url = f"https://itunes.apple.com/lookup?id={','.join(chunk)}&country=kr"
         ok, data = http_json(url)
-        if ok:
-            found_now = {}
-            for r in data.get("results", []):
-                tid = str(r.get("trackId", ""))
-                if tid:
-                    found_now[tid] = {
-                        "kr_store_url": r.get("trackViewUrl", ""),
-                        "kr_languages": r.get("languageCodesISO2A", []),
-                        "kr_track_name": r.get("trackName", ""),
-                    }
-            for tid in chunk:
-                kr_cache[tid] = found_now.get(tid)
+        if not ok:
+            raise ConnectionError("Korea App Store lookup failed")
+        found_now = {}
+        for r in data.get("results", []):
+            tid = str(r.get("trackId", ""))
+            if tid:
+                found_now[tid] = {
+                    "kr_store_url": r.get("trackViewUrl", ""),
+                    "kr_languages": r.get("languageCodesISO2A", []),
+                    "kr_track_name": r.get("trackName", ""),
+                }
+        for tid in chunk:
+            kr_cache[tid] = found_now.get(tid)
         time.sleep(1.5)
     return kr_cache
 
 
-def main() -> int:
+def sync() -> None:
     snap = json.loads(SNAPSHOT_PATH.read_text(encoding="utf-8"))
     raw_cache = json.loads(ITUNES_CACHE_PATH.read_text(encoding="utf-8")) if ITUNES_CACHE_PATH.exists() else {}
     cache = {
@@ -474,6 +477,14 @@ def main() -> int:
     OUT_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print("\n=== DWAEJIKO EMPIRICAL DATASET READY ===", flush=True)
     print(json.dumps(out["stats"], ensure_ascii=False, indent=2), flush=True)
+
+
+def main() -> int:
+    try:
+        sync()
+    except OSError as error:
+        write_status(read_json(OUT_PATH)["editions"], {"Apple 앱스토어": describe(error)})
+        print(f"::warning::App Store sync failed ({error}); the last good dataset stays live.")
     return 0
 
 

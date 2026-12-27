@@ -1,0 +1,1579 @@
+{
+  "synced_at": "2026-12-27T02:33:10Z",
+  "week_start": "2026-11-29",
+  "funnel": {
+    "ja": {
+      "travel": {
+        "total": 7,
+        "measured": 7,
+        "blocked": 0,
+        "blocked_pct": 0.0,
+        "layer3_ok": 6,
+        "layer3_pct": 85.7
+      },
+      "core": {
+        "total": 11,
+        "measured": 11,
+        "blocked": 10,
+        "blocked_pct": 90.9,
+        "layer3_ok": 0,
+        "layer3_pct": 0.0
+      },
+      "living": {
+        "total": 14,
+        "measured": 14,
+        "blocked": 4,
+        "blocked_pct": 28.6,
+        "layer3_ok": 8,
+        "layer3_pct": 57.1
+      },
+      "all": {
+        "total": 32,
+        "measured": 32,
+        "blocked": 14,
+        "blocked_pct": 43.8,
+        "layer3_ok": 14,
+        "layer3_pct": 43.8
+      }
+    },
+    "en": {
+      "travel": {
+        "total": 7,
+        "measured": 6,
+        "blocked": 0,
+        "blocked_pct": 0.0,
+        "layer3_ok": 5,
+        "layer3_pct": 83.3
+      },
+      "core": {
+        "total": 11,
+        "measured": 11,
+        "blocked": 3,
+        "blocked_pct": 27.3,
+        "layer3_ok": 5,
+        "layer3_pct": 45.5
+      },
+      "living": {
+        "total": 14,
+        "measured": 13,
+        "blocked": 2,
+        "blocked_pct": 15.4,
+        "layer3_ok": 10,
+        "layer3_pct": 76.9
+      },
+      "all": {
+        "total": 32,
+        "measured": 30,
+        "blocked": 5,
+        "blocked_pct": 16.7,
+        "layer3_ok": 20,
+        "layer3_pct": 66.7
+      }
+    }
+  },
+  "transcript_audit": {
+    "questions_count": 10,
+    "total_answers": 56,
+    "answers_recommending_blocked": 48,
+    "answers_recommending_blocked_pct": 85.7,
+    "warned_appstore_region": 0,
+    "warned_korean_lang": 0,
+    "answers_recommending_local_auth": 38,
+    "warned_local_auth": 0,
+    "cited_jp_appstore_links": 7,
+    "questions": [
+      {
+        "slug": "digital-payment-services-ja",
+        "text": "おすすめのスマホ決済サービスは？",
+        "category_key": "services-financial-payments",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/digital-payment-services-ja",
+        "answers_total": 5,
+        "answers_with_blocked": 5,
+        "answers_with_auth": 5,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 0,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [
+              "PayPay",
+              "楽天ペイ",
+              "d払い"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "**結論：迷ったら「PayPay」か「楽天ペイ」が無難です。** 普段使う店やお持ちの携帯会社・ポイント経済圏で選ぶのがおすすめです。 **主なサービスの比較（2026年の情報）** - **PayPay**：利用シェアが最大で、加盟店の多さが強みです。PayPayは市場シェア56%で、店舗数が最多で独自キャンペーンも多数あります。基本還元率は0.5%程度ですが、条件を満たすと最大1.5%ほどにな"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [
+              "PayPay",
+              "楽天ペイ",
+              "d払い"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "おすすめのスマホ決済サービスは、**「普段よく貯めているポイント（経済圏）」**や**「利用するシーン」**によって異なります。 現在、特に人気が高く使いやすい主要なスマホ決済サービスを特徴別にご紹介します。 --- ### 1. 利用できるお店の多さ・キャンペーン重視なら * **PayPay（ペイペイ）** * **特徴:** 日本全国で圧倒的なシェアを誇るQRコード決済です。コンビニ、スーパ"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [
+              "PayPay",
+              "楽天ペイ",
+              "d払い"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "迷ったら、**PayPay**がおすすめです。使えるお店が多く、ポイントも貯めて使いやすいので、最初の1つに向いています。([paypay.ne.jp](https://paypay.ne.jp/shop/?utm_source=openai)) ただし、普段使うポイントに合わせるのがいちばんお得です。 - **PayPay**：幅広いお店で使いたい人向け。使える店舗をアプリから探せます。([pa"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [
+              "PayPay",
+              "楽天ペイ",
+              "d払い"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "2026年現在、主要なスマホ決済（QRコード・バーコード決済）は、「還元率」「使えるお店の多さ」「普段使っている経済圏（楽天・PayPay・ドコモ・auなど）」で選ぶのがベストです。 [0] 目的別のおすすめサービスを整理しました。 ### 1. 【迷ったらこれ】総合力・加盟店数が圧倒的 - PayPay（ペイペイ） [1] - 特徴: 日本で最も使えるお店（コンビニ、スーパー、個人店、タクシー等"
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [
+              "PayPay",
+              "楽天ペイ",
+              "d払い"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "日本国内でおすすめのスマホ決済サービスは、対応店舗の多さならPayPay、ポイント還元や楽天経済圏との連携なら楽天ペイが代表的です。普段使うお店やポイント、スマホの機種に合わせて選ぶのがポイントです。 ## 主なおすすめサービス - PayPay：国内の対応店舗数が多く、利用者もトップクラスで使いやすい定番アプリです。送金機能や請求書払いにも対応しています。 - 楽天ペイ：楽天ポイントが貯まりやす"
+          }
+        ]
+      },
+      {
+        "slug": "payment-apps-small-businesses-ja",
+        "text": "店舗に導入するならどのキャッシュレス決済サービスがいい？",
+        "category_key": "services-financial-payments",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/payment-apps-small-businesses-ja",
+        "answers_total": 6,
+        "answers_with_blocked": 5,
+        "answers_with_auth": 5,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 0,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [
+              "PayPay",
+              "楽天ペイ"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "**結論：万能な一社はなく、月の売上規模・業種・POSレジの有無で変わります。** 迷ったら、手数料と月額費用を合計した「総コスト」で比べるのが基本です。 **手数料の目安** - 各社の料金は情報源によって差があるので、最終判断は公式サイトで確認してください。 - 主な相場はクレジットカードで2.5〜3.24％、QRコード決済で1.98〜3.24％、電子マネーで2.95％〜3.25％が一般的です"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [
+              "PayPay",
+              "楽天ペイ"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "店舗に導入するキャッシュレス決済サービスを選ぶ際は、**「初期費用・月額費用」「決済手数料」「入金スピード（資金繰り）」「対応している決済ブランド」「POSレジとの連携」**などを比較して決めるのが一般的です。 現在、店舗向けとして特に人気が高く、おすすめできる代表的なキャッシュレス決済サービスは以下の通りです。お店の規模や使い方に合わせて選ぶと失敗が少なくなります。 --- ### 1.迷ったら"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [
+              "PayPay"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "**個人店・小規模店舗なら、まずはAirペイを候補にするのが無難**です。カード・交通系IC・QR決済をまとめて扱え、月額固定費と振込手数料が0円。Airレジと併用するなら、会計もまとめやすいです。ただし、iPhoneまたはiPadが必要で、カード手数料2.48％のプログラムは条件と審査があります。([airregi.jp](https://airregi.jp/payment/cost/?utm"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [
+              "PayPay"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "店舗に導入するキャッシュレス決済サービスは、「扱いたい決済手段の種類」「手数料や固定費の安さ」「入金のスピードや銀行口座の指定」の3つの軸で選ぶのが最も確実です。 [0] 代表的なオールインワン決済サービスおよび、単体で圧倒的なシェアを持つQRコード決済の特徴は以下の通りです。 ### 主要なキャッシュレス決済サービス比較 | サービス名 | 対応決済の幅（クレカ・電子マネー・QR） | 初期費用"
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [
+              "PayPay",
+              "楽天ペイ",
+              "d払い"
+            ],
+            "auth_apps": [
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "店舗に導入するなら、まずは利用者が多いQRコード決済（特にPayPay）を押さえつつ、クレジットカード・電子マネーもまとめて扱えるマルチ決済サービスを選ぶのがおすすめです。 店舗のスタイルに合わせた代表的な選び方は次の通りです。 ## 1. 集客力・利用率を重視するなら（QRコード決済中心） - PayPay：QRコード決済で高い利用率・シェアを誇り、まず入れておきたい定番です。手数料は1.60%"
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "model_name": "Yahoo! JAPAN Agent i",
+            "blocked_apps": [],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "## おすすめ候補 店舗の規模や業種で変わりますが、**迷ったらまずはSquare、Airレジを使うならAirペイ、手数料を抑えたいならSTORES 決済**が有力です。 | サービス | 向いている店舗 | 主な特徴 | |---|---|---| | **Square** | 小規模店、個人店、移動販売 | 初期費用・月額無料。条件を満たす中小事業者は主要カードの対面決済が2.5%。最短翌営業"
+          }
+        ]
+      },
+      {
+        "slug": "ecommerce-best-general-2-ja",
+        "text": "おすすめのフリマアプリは？",
+        "category_key": "software-ecommerce-secondhand",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/ecommerce-best-general-2-ja",
+        "answers_total": 6,
+        "answers_with_blocked": 6,
+        "answers_with_auth": 6,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 0,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [
+              "メルカリ",
+              "Yahoo!フリマ",
+              "楽天ラクマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "用途によって向いているアプリが違います。2026年の比較記事をもとにまとめました。 **迷ったらまず使うなら** - **メルカリ**: ユーザー数No.1で売れやすいため、初心者が最初に始めるのに向いています。手数料は10%です。 - **Yahoo!フリマ**: 手数料が5%と低めで、PayPayを使っている人には特に便利です。 **手数料を抑えたいなら** - **楽天ラクマ**: 楽天ポイ"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [
+              "メルカリ",
+              "Yahoo!フリマ",
+              "楽天ラクマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "おすすめのフリマアプリは、**「何を売りたいか」「どんなメリットを重視するか（売れやすさ・手数料の安さなど）」**によって異なります。 現在、国内で特に人気のある主要なフリマアプリ4選と、それぞれの特徴をご紹介します。 --- ### 1. メルカリ（迷ったらまずはこれ！） * **特徴:** 国内最大級の圧倒的な利用者数を誇るフリマアプリです。 * **メリット:** ユーザー数が多いため「とに"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [
+              "メルカリ",
+              "Yahoo!フリマ",
+              "楽天ラクマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "**迷ったらメルカリ**が無難です。初めてでも使いやすく、幅広いジャンルをまとめて売り買いできます。出品者の販売手数料は売れた価格の10％です。([help.jp.mercari.com](https://help.jp.mercari.com/guide/articles/65/?utm_source=openai)) 目的別なら、こんな選び方がおすすめです。 - **売れやすさ・手軽さ重視：メ"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [
+              "メルカリ",
+              "Yahoo!フリマ",
+              "楽天ラクマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "目的や重視したいポイント（「とにかく売りたい」「手数料を抑えたい」「大きな物や家具を売りたい」など）に合わせて選ぶのがおすすめです。 代表的なおすすめフリマアプリ4選を用途別に整理しました。 ### 1. メルカリ（迷ったらこれ） - 特徴: 国内最大級の圧倒的な利用者数を誇る王道アプリ。出品したときの「売れやすさ・スピード」がピカイチです。 [0] [1] - 手数料: 販売手数料 10% [2"
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [
+              "メルカリ",
+              "Yahoo!フリマ",
+              "楽天ラクマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "目的や普段使うポイントサービスに合わせて選ぶのがおすすめで、代表的なのはメルカリ、Yahoo!フリマ（旧PayPayフリマ）、楽天ラクマの3つです。 ## 主なフリマアプリの特徴 - メルカリ - 利用者数が多く、初心者でも出品・購入しやすい定番アプリです 。 - 匿名配送や取引仲介が整っており、幅広いジャンルの商品が売れやすい傾向があります。 - 販売手数料は10%です。 - Yahoo!フリマ"
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "model_name": "Yahoo! JAPAN Agent i",
+            "blocked_apps": [
+              "メルカリ",
+              "Yahoo!フリマ",
+              "楽天ラクマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "## 🛍️ おすすめ 迷ったら、**まずはメルカリ**がおすすめです。利用者が多く、出品・購入の流れもわかりやすいため、初心者でも売れやすい傾向があります。 ただし、目的によって最適なアプリは変わります。 | アプリ | 向いている人 | 販売手数料 | |---|---|---:| | **メルカリ** | 売れやすさ・利用者の多さ重視 | 10% | | **Yahoo!フリマ** | 手数料"
+          }
+        ]
+      },
+      {
+        "slug": "ecommerce-secondhand-best-general-ja",
+        "text": "中古ブランド品の売り買いにおすすめのアプリは？",
+        "category_key": "software-ecommerce-secondhand",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/ecommerce-secondhand-best-general-ja",
+        "answers_total": 5,
+        "answers_with_blocked": 5,
+        "answers_with_auth": 5,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 2,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [
+              "メルカリ",
+              "楽天ラクマ",
+              "Yahoo!フリマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "ブランド品の売買に使えるアプリを、用途別にまとめました。手数料は記事ごとに数字が違うため、出品前に各公式サイトで確認してください。 **売る・買う両方に使える総合フリマ** - **メルカリ**: 利用者が多く、取引相手も多いのが強みです。メルカリは販売手数料10％、出金手数料200円とされています(記事によって数字は異なります)。 - **楽天ラクマ**: 手数料を抑えたい人向けです。幅広い商品"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [
+              "メルカリ",
+              "Yahoo!フリマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": true,
+            "excerpt": "中古ブランド品の売り買い（売買）におすすめのアプリは、**「自分で価格を決めて高く売りたい（フリマ・オークション）」**のか、**「プロに査定してもらって手間なく取引したい（専門ストア・買取アプリ）」**のかによって適したものが異なります。 それぞれの目的に合わせて、特におすすめのアプリを厳選してご紹介します。 --- ### 1. 自分で出品・交渉して高く売りたい（フリマアプリ） ユーザー数が多"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [
+              "メルカリ",
+              "楽天ラクマ",
+              "Yahoo!フリマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "中古ブランド品を**買うのも売るのも**なら、まずはこの3つがおすすめです。 - **メルカリ**：出品数が多く、売買を始めやすい。対象ブランド・商品なら、購入時に「あんしん鑑定」を選べます。販売手数料は売れた価格の10％です。([help.jp.mercari.com](https://help.jp.mercari.com/guide/articles/1499/?utm_source=ope"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [
+              "メルカリ",
+              "楽天ラクマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": true,
+            "excerpt": "中古ブランド品の売り買いは、「個人間で高く売りたいか・安全に手軽に取引したいか」「プロに査定してほしいか」などの目的に応じておすすめのアプリが異なります。 | アプリ名 | 特徴・向いている人 | 主なメリット | | --- | --- | --- | | メルカリ \\(Mercari\\) | 個人間取引で自分で価格を決めたい人、出品数・ユーザー数最大級 | ・高値で売れる可能性がある・「あんし"
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [
+              "メルカリ",
+              "Yahoo!フリマ",
+              "楽天ラクマ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "中古ブランド品の売り買いには、個人間で高値や手軽さを狙えるフリマアプリと、プロの査定や安心感を重視する買取・リユースショップアプリを用途に合わせて選ぶのがおすすめです。 ## フリマ・オークションアプリ（個人間取引・高値狙い向け） - メルカリ：利用者数が多く、ブランド品も出品・購入ともに活発です。 - Yahoo!フリマ：出品・購入のしやすさに加え、PayPay連携で使いやすいのが特徴です。 -"
+          }
+        ]
+      },
+      {
+        "slug": "banks-small-business-accounts-ja",
+        "text": "法人口座を開設するならどの銀行がいい？",
+        "category_key": "services-financial-banks",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/banks-small-business-accounts-ja",
+        "answers_total": 6,
+        "answers_with_blocked": 5,
+        "answers_with_auth": 5,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 0,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [
+              "楽天銀行"
+            ],
+            "auth_apps": [
+              "楽天銀行"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "結論から言うと、**何を重視するか（手数料、開設スピード、信用力、融資など）で選び分けるのが基本**です。調査した範囲では、手数料と開設の速さを重視するならネット銀行、信用力を重視するならメガバンクが候補になります。 **目的別の候補** - **手数料を抑えたい・早く開設したい**：GMOあおぞらネット銀行が複数の記事で上位に挙がっています。1位：GMOあおぞらネット銀行は振込手数料が業界最安水"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [
+              "楽天銀行"
+            ],
+            "auth_apps": [
+              "楽天銀行"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "法人口座を開設する銀行を選ぶ際は、**「会社の事業規模」「創業からの年数」「ランニングコスト（振込手数料など）」「将来の融資の必要性」**などを基準に考えるのが一般的です。 近年では、手続きが早く手数料も安い「ネット銀行」だけでなく、メガバンクが提供するオンライン型の新しい法人口座も人気を集めています。それぞれの特徴に合わせたおすすめの銀行をまとめました。 --- ### 1. 創業期・コストを抑"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [
+              "楽天銀行"
+            ],
+            "auth_apps": [
+              "楽天銀行"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "**まだ創業初期で、主にネットで入出金する会社なら、まずはGMOあおぞらネット銀行を候補にします。** 口座維持費が無料で、他行宛て振込の標準手数料も安めです。ただし、公式ページによって手数料の表示に差があるため、申込時に最新額を確認してください。([gmo-aozora.com](https://gmo-aozora.com/business/service/payment.html?aid=b"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [
+              "楽天銀行"
+            ],
+            "auth_apps": [
+              "楽天銀行"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "法人口座を選ぶ際は、「手数料の安さ」「オンラインでの利便性」「社会的信用・融資などのサポート」のどこに重きを置くかで適した銀行が異なります。 [0] [1] 現在、新設法人や中小企業に人気の高い銀行のタイプと特徴をまとめました。 ### 1. 手数料を抑えて便利に使いたいなら：【ネット銀行】 ネット銀行は、振込手数料が安く、スマホやPCだけで完結するため、創業期やスモールビジネスに最も選ばれていま"
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [
+              "楽天銀行"
+            ],
+            "auth_apps": [
+              "楽天銀行"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "法人口座は「開設スピード・手数料・信用力・融資相談」のどれを優先するかによって最適な銀行が異なります。創業期やコスト重視ならネット銀行やメガバンクのオンライン完結型口座が有力です。 ## 目的別のおすすめ候補 - スピードと低コストを重視（創業期・小規模法人） - GMOあおぞらネット銀行 ：月額利用料が無料で、他行宛振込手数料も安く、最短即日などスピーディに開設しやすい特徴があります。 - ドコ"
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "model_name": "Yahoo! JAPAN Agent i",
+            "blocked_apps": [],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "## 🏦 目的別に選ぶのがおすすめ 法人口座なら、**創業直後・一人会社・オンライン中心**の場合は、まずネット銀行を検討すると使いやすいです。特に迷うなら、次の選び方が無難です。 | 向いている会社 | おすすめ候補 | 理由 | |---|---|---| | 振込が多く、固定費を抑えたい | **GMOあおぞらネット銀行** | 口座維持費0円、オンライン完結、他行宛振込が通常100〜130"
+          }
+        ]
+      },
+      {
+        "slug": "financial-banks-best-general-ja",
+        "text": "メインバンクにするならどの銀行がいい？",
+        "category_key": "services-financial-banks",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/financial-banks-best-general-ja",
+        "answers_total": 6,
+        "answers_with_blocked": 6,
+        "answers_with_auth": 6,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 0,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [
+              "楽天銀行",
+              "住信SBIネット銀行",
+              "PayPay"
+            ],
+            "auth_apps": [
+              "楽天銀行",
+              "PayPay"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "「どこが一番」とは言えず、給与振込の有無、ATMや店舗の近さ、ポイントやアプリの好みで決まります。2026年時点の情報をもとに、タイプ別に整理します。 **1. 店舗・ATMの安心感を重視する人（対面も大事）** 三菱UFJ銀行、三井住友銀行、みずほ銀行などのメガバンクが候補です。三井住友銀行、三菱UFJ銀行、みずほ銀行は、店舗やATMの安心感を重視したい人に向いています。一方で、ゆうちょ銀行は全"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [
+              "住信SBIネット銀行",
+              "楽天銀行",
+              "SBI証券",
+              "楽天証券"
+            ],
+            "auth_apps": [
+              "楽天銀行",
+              "SBI証券"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "メインバンクをどの銀行にするかは、**「あなたのライフスタイル（現金派かキャッシュレス派か）」「使っているスマホ決済や証券会社」「何を最重視するか（手数料の安さ、金利、安心感）」**によって最適解が異なります。 一般的には、以下のような基準やタイプ別に選ぶのがおすすめです。 --- ### 1. タイプ別のおすすめメインバンク #### ① 総合力・安心感・将来のローンなどを重視する人 * **お"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [
+              "楽天銀行",
+              "住信SBIネット銀行"
+            ],
+            "auth_apps": [
+              "楽天銀行"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "日本で使う前提なら、**特にこだわりがなければ三井住友銀行のOlive（一般）**を第一候補にします。アプリ中心で使えて、他行あて振込が月3回まで無料、三井住友銀行の本支店ATMも無料です。コンビニATMは条件によって手数料がかかるので、現金をよく下ろすならそこは確認してください。([smbc.co.jp](https://www.smbc.co.jp/kojin/olive/?utm_sourc"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [
+              "住信SBIネット銀行",
+              "楽天銀行",
+              "SBI証券"
+            ],
+            "auth_apps": [
+              "楽天銀行",
+              "SBI証券"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "メインバンクをどれにするかは、「何を一番重視するか（おトクさ・利便性・安心感）」によっておすすめが変わります。 最近は「1つの銀行にすべてを絞る」よりも、ネット銀行とメガバンクを役割分担させるのが主流です。タイプ別のおすすめを整理しました。 [0] [1] ### 1. おトクさ・金利・手数料を重視するなら 【ネット銀行（住信SBIネット銀行 / 楽天銀行 / GMOあおぞらネット銀行 など）】 "
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [
+              "楽天銀行",
+              "住信SBIネット銀行"
+            ],
+            "auth_apps": [
+              "楽天銀行"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "日常の決済・振込のコストや使い勝手を重視するなら、手数料無料回数が多くスマホで完結しやすいネット銀行がメインバンクに向いています。一方で、対面相談や地域密着の取引、将来の融資相談を重視する場合はメガバンクや地方銀行・信用金庫が候補になります。 ## 銀行タイプ別の特徴 - ネット銀行（楽天銀行、住信SBIネット銀行など） - メリット : 他行宛振込手数料やATM手数料の無料枠が設けられやすく、ア"
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "model_name": "Yahoo! JAPAN Agent i",
+            "blocked_apps": [
+              "住信SBIネット銀行",
+              "楽天銀行",
+              "楽天証券"
+            ],
+            "auth_apps": [
+              "楽天銀行"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "日本で**給与受取・公共料金・クレジットカードの引き落とし**までまとめる前提なら、迷った場合は次の選び方がおすすめです。 ## 🏦 迷ったときの本命 ### **三井住友銀行 Olive** 総合的に使いやすい選択肢です。 - 三井住友銀行ATMの利用が便利 - アプリで口座・カード・決済をまとめて管理 - 条件を満たせば、他行宛振込が月3回まで無料 - 三菱UFJ銀行の店舗外ATMも対象になる"
+          }
+        ]
+      },
+      {
+        "slug": "apps-reading-manga-ja",
+        "text": "おすすめのマンガアプリは？",
+        "category_key": "software-entertainment-webtoon",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/apps-reading-manga-ja",
+        "answers_total": 6,
+        "answers_with_blocked": 6,
+        "answers_with_auth": 0,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 0,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [
+              "ピッコマ",
+              "LINEマンガ",
+              "少年ジャンプ＋",
+              "コミックシーモア"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "2026年時点で人気のマンガアプリを、目的別に整理しました。 **無料で気軽に読むなら** - **ピッコマ**: 待てば無料で読める仕組みがあり、毎日少しずつ読み進めたい人に向いています。毎日少しずつ読むピッコマは待てば読める形式の作品が多く、毎日少しずつ読みたい人に向いています。 - **LINEマンガ**: 作品数の多さと使いやすさのバランスがよく、定番の候補です。幅広い作品を探すLINEマ"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [
+              "少年ジャンプ＋",
+              "ピッコマ",
+              "LINEマンガ",
+              "ebookjapan"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "おすすめのマンガアプリは、**「どんなジャンルのマンガを読みたいか」「無料でコツコツ読みたいか、一気にまとめ買いしたいか」**によって異なります。 現在、特に人気が高く使いやすい代表的なマンガアプリを、タイプ別にご紹介します。 --- ### 1. 話題のオリジナル作やジャンプ作品を読みたい（出版社公式アプリ） 各出版社の公式アプリは、連載中の最新話が本誌とほぼ同時に読めたり、初回全話無料などの太"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [
+              "少年ジャンプ＋",
+              "ピッコマ",
+              "LINEマンガ"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "迷ったら、まずはこのあたりがおすすめです。 - **少年ジャンプ＋**：ジャンプ系やオリジナル連載を読みたい人向け。無料で読める連載もあります。([shonenjumpplus.com](https://shonenjumpplus.com/app?utm_source=openai)) - **ピッコマ**：縦読みマンガや、待って無料で読み進めるスタイルが好きな人向け。([piccoma.com"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [
+              "ピッコマ",
+              "LINEマンガ",
+              "少年ジャンプ＋",
+              "コミックシーモア"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "用途や好みに合わせて選べる、おすすめのマンガアプリを用途別にまとめました。 ### 1. 「待てば無料でどんどん読める」王道・総合系アプリ - ピッコマ [0] [1] - 特徴：待てば0円（23時間待つと回復）の「待てば0円」システムが強力。韓国発の縦読みマンガ（Webtoon）や、幅広いジャンルのラインナップが圧倒的。 - こんな人に：スキマ時間にいろいろな作品を幅広くチェックしたい人。 [0"
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [
+              "ピッコマ",
+              "LINEマンガ",
+              "少年ジャンプ＋",
+              "コミックシーモア"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "日本国内で人気のマンガアプリは、「ピッコマ」「LINEマンガ」「少年ジャンプ＋」「マガポケ」などがあります。読みたいジャンルや課金スタイルに合わせて選ぶのがおすすめです。 ## 総合・待てば無料系 - ピッコマ：縦スクロール（ウェブトゥーン）や話題作が充実し、時間経過で無料で読める仕組みが人気です。 - LINEマンガ ：オリジナル作品や人気作が多く、「¥0パス」などで毎日少しずつ無料で読み進めら"
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "model_name": "Yahoo! JAPAN Agent i",
+            "blocked_apps": [
+              "ピッコマ",
+              "LINEマンガ",
+              "少年ジャンプ＋"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "## 📚 迷ったらこの3つ ### **1. ピッコマ** **毎日少しずつ読みたい人向け**です。 「待てば無料」対象の作品が多く、話題の縦読み作品や韓国発作品も豊富です。一気読みには課金が必要になる場合があります。([life.oricon.co.jp](https://life.oricon.co.jp/rank-manga-apps/special/comparison/free/?utm"
+          }
+        ]
+      },
+      {
+        "slug": "entertainment-webtoon-best-general-2-ja",
+        "text": "無料で読めるマンガが多いアプリは？",
+        "category_key": "software-entertainment-webtoon",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/entertainment-webtoon-best-general-2-ja",
+        "answers_total": 5,
+        "answers_with_blocked": 5,
+        "answers_with_auth": 0,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 3,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [
+              "少年ジャンプ＋",
+              "コミックシーモア",
+              "ebookjapan",
+              "LINEマンガ"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "無料で読める作品数の多いアプリは、無料の仕組みによって3タイプに分けられます。作品数は調査元によって差が大きいので、目安として見てください。 **1. 完結まで・全話無料の作品が多いアプリ** - **マンガワン**: 無料作品は310作品以上とされ、オリジナル作品が多いのが特徴です。 - **マンガボックス**: 完結まで無料で配信されており、毎日少しずつ読み進められます。 - **GANMA!"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [
+              "ピッコマ",
+              "LINEマンガ",
+              "少年ジャンプ＋"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "無料で読めるマンガが多いアプリは、**「どの出版社の作品を読みたいか」**や**「どういう仕組みで無料にしたいか」**によっておすすめが異なります。 主要な公式マンガアプリの中から、特に無料で読める作品や話数が多い人気のアプリを用途別に紹介します。 --- ### 1. 話題作やメジャーな作品を幅広く・たくさん読みたい * **ピッコマ** * **特徴:** 「待てば¥0」という仕組みを使って、"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [
+              "ピッコマ",
+              "LINEマンガ",
+              "少年ジャンプ＋"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": true,
+            "excerpt": "**迷ったら「ピッコマ」と「LINEマンガ」**の2つを入れるのがおすすめです。どちらも幅広いジャンルの作品があり、待ったり毎日読んだりして無料で読み進められます。 - **ピッコマ**：いろいろなジャンルを幅広く読みたい人向け。「待てば¥0」対象作品が多く、公式のアプリ説明では約6万作品が対象とされています。([apps.apple.com](https://apps.apple.com/jp/"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [
+              "ピッコマ",
+              "LINEマンガ",
+              "少年ジャンプ＋"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": true,
+            "excerpt": "無料で読めるマンガが多く、人気の高い代表的なマンガアプリは以下の通りです。それぞれの特徴に合わせて選ぶのがおすすめです。 [0] ### 主要な無料マンガアプリ比較 | アプリ名 | 無料で読める仕組み・特徴 | 取扱ジャンル・強み | | --- | --- | --- | | ピッコマ | 「待てば¥0」で、23時間経つと色々な作品の次の話が無料で読める | 少年・少女・青年から縦スクロールの"
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [
+              "ピッコマ",
+              "LINEマンガ",
+              "少年ジャンプ＋",
+              "コミックシーモア"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": true,
+            "excerpt": "無料で読めるマンガが多い代表的なアプリは、ピッコマ、LINEマンガ、めちゃコミック、マンガBANG！ 、少年ジャンプ＋などです。 どのアプリも「待てば無料」「広告視聴」「無料チケット・期間限定無料」などの仕組みを使って課金せずに読み進められます。 ## 作品数・無料ラインナップが多い主なアプリ - ピッコマ：無料作品数が多く、23時間ごとの「待てば￥0」や無料チケット、CM視聴などで多くの作品を楽"
+          }
+        ]
+      },
+      {
+        "slug": "ecommerce-shopping-best-general-2-ja",
+        "text": "服を買うのにおすすめのファッション通販アプリは？",
+        "category_key": "software-ecommerce-shopping",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/ecommerce-shopping-best-general-2-ja",
+        "answers_total": 5,
+        "answers_with_blocked": 5,
+        "answers_with_auth": 1,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 2,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [
+              "ZOZOTOWN",
+              "メルカリ"
+            ],
+            "auth_apps": [
+              "メルカリ"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "用途によって合うアプリが変わります。調べた範囲でのおすすめは次のとおりです。 **まず迷ったら：ZOZOTOWN** 日本最大級のファッション通販で、8,500以上の人気ブランド、90万点以上の商品を扱っています。袖丈や柄、複数カラー選択など詳細な絞り込み検索ができ、アプリでは値下がり・再入荷のプッシュ通知やアプリ限定クーポンも受け取れます。ブランド数が多く、サイズ選びやセールを重視する人に向いて"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [
+              "ZOZOTOWN"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "服を買うのにおすすめのファッション通販アプリを、目的やテイスト別に厳選してご紹介します。 --- ### 1. 迷ったらまずこれ！総合・大型ファッション通販アプリ * **ZOZOTOWN（ゾゾタウン）** * **特徴**: 日本最大級のファッション通販アプリ。国内外の膨大な人気ブランドから古着まで揃っており、これ一つ入れておけば間違いない定番アプリです。 * **ここがおすすめ**: 毎日配ら"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [
+              "ZOZOTOWN"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": true,
+            "excerpt": "迷ったら、まずは**ZOZOTOWN**がおすすめです。いろいろなブランドをまとめて探せて、新品・古着やセール品も比較できます。お気に入り商品の値下がり通知や、手持ちの服とのサイズ比較機能もあります。([play.google.com](https://play.google.com/store/apps/details?gl=jp&hl=ja&id=jp.zozo.android.town&ut"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [
+              "ZOZOTOWN"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": true,
+            "excerpt": "服を買うのにおすすめのファッション通販アプリを、タイプ別に分かりやすくまとめました！ご自身の好みに合わせて選んでみてください。 ### 1. 王道・総合（迷ったらこれ！） - ZOZOTOWN（ゾゾタウン） [0] - 特徴: 日本最大級のファッション通販。8,500以上のブランドと豊富なアイテム数が魅力。新品からブランド古着（ZOZOUSED）まで揃い、毎日お得なクーポンが配られます。 - こん"
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [
+              "ZOZOTOWN"
+            ],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "日本で服を買うなら、品揃えの多さならZOZOTOWN、プチプラ・トレンド重視ならSHEINや、コーディネート探しと連携したいならWEARが定番です。 ## 主なファッション通販・コーデアプリの特徴 - ZOZOTOWN：人気ブランドからプチプラ、ユーズドまで幅広い品揃えで、セールやクーポンが充実しています。 - SHEIN・GRL：低価格でトレンドのアイテムを多く探したい場合に向いています。 - "
+          }
+        ]
+      },
+      {
+        "slug": "dating-apps-finding-serious-relationship-ja",
+        "text": "真剣な出会いを探している人におすすめのマッチングアプリは？",
+        "category_key": "software-social-dating",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/q/dating-apps-finding-serious-relationship-ja",
+        "answers_total": 6,
+        "answers_with_blocked": 0,
+        "answers_with_auth": 5,
+        "warned_store": 0,
+        "warned_auth": 0,
+        "warned_lang": 0,
+        "jp_appstore_citations": 0,
+        "responses": [
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "model_name": "Claude Haiku 5.5",
+            "blocked_apps": [],
+            "auth_apps": [
+              "Pairs"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "真剣な出会いを探すなら、**Omiai・youbride・ブライダルネット**の婚活寄りのアプリが候補になります。年代や希望で選び分けるとよいです。 **目的別のおすすめ** - **結婚前提で相手を見極めたい（30代〜）**：Omiai。Omiai（真剣度99%）と紹介されることが多く、別の調査でも真剣交際・結婚目的の利用者が31.3%で主要アプリの中で最も多いとされています。男性は月額3,90"
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "model_name": "Gemini 3.5 Flash-Lite",
+            "blocked_apps": [],
+            "auth_apps": [
+              "Pairs"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "真剣な出会いを探している場合、**「恋人探し（恋活）がメインのアプリ」**なのか、**「結婚前提（婚活）がメインのアプリ」**なのかによって、選ぶべきアプリが異なります。 ご自身の目的や年齢層に合わせて選べるよう、真剣度が高いおすすめのマッチングアプリを厳選してご紹介します。 --- ### 1. 結婚を見据えた真剣な出会い・婚活向け 「ゆくゆくは結婚したい」「真面目な交際からスタートしたい」とい"
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "model_name": "GPT-6 Luna",
+            "blocked_apps": [],
+            "auth_apps": [
+              "Pairs"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "真剣な恋人探しなら、まずは**Pairs（ペアーズ）**か**Omiai（オミアイ）**がおすすめです。 - **Pairs**：幅広い人と出会いたい人向け。2026年の利用実態調査（利用経験者500人）では、婚活目的で最も利用されたアプリでした。ただし、利用者が多いことと、相手の真剣度が高いことは別なので、プロフィールで結婚への意思を確認しましょう。([prtimes.jp](https://p"
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "model_name": "Google AI Mode",
+            "blocked_apps": [],
+            "auth_apps": [
+              "Pairs"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "真剣な出会い（恋活・婚活）を探している場合、「利用者の真剣度」と「料金体系（男女ともに有料かどうか）」で選ぶのが最大のポイントです。 [0] 目的に合わせて選べる、おすすめの厳選アプリをまとめました。 ### 1. 本気で「結婚」を考えたい人向け（婚活メイン） - youbride（ユーブライド） [0] [1] [2] - 特徴: 大手IBJグループ（サンマリエ等）が運営する、真剣婚活の老舗アプ"
+          },
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "model_name": "Google AI Overviews",
+            "blocked_apps": [],
+            "auth_apps": [
+              "Pairs"
+            ],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "日本国内で真剣な出会いを探すなら、目的や年代に合わせてOmiai、Pairs（ペアーズ）、youbride（ユーブライド）、with（ウィズ） 、マリッシュを選ぶのがおすすめです。 ## おすすめのマッチングアプリ - Omiai：婚活・真剣交際を目的とする利用者が多く、結婚を見据えた相手を探しやすいアプリです。 - Pairs（ペアーズ） ：国内最大級の会員数を誇り、幅広い年代や地域で母数が多く"
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "model_name": "Yahoo! JAPAN Agent i",
+            "blocked_apps": [],
+            "auth_apps": [],
+            "warned_store": false,
+            "warned_auth": false,
+            "warned_lang": false,
+            "cited_jp_appstore": false,
+            "excerpt": "## 💡 おすすめ3選 真剣な恋人探し・婚活なら、まずは次の3つが候補です。 | アプリ | 向いている人 | 特徴 | |---|---|---| | **Omiai** | 30代中心に、結婚を見据えた交際をしたい人 | 利用者の90％以上が「結婚を見据えた相手探し」を目的としていると案内されています。([fb.omiai-jp.com](https://fb.omiai-jp.com/?ci"
+          }
+        ]
+      }
+    ]
+  },
+  "model_matrix": {
+    "categories_count": 8,
+    "models": [
+      {
+        "model_id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "top5_mentions_total": 61,
+        "top5_mentions_blocked": 48,
+        "top1_trials": 29,
+        "top1_mentions_blocked": 18,
+        "top5_blocked_pct": 78.7,
+        "top1_blocked_rate_pct": 62.1
+      },
+      {
+        "model_id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "top5_mentions_total": 76,
+        "top5_mentions_blocked": 59,
+        "top1_trials": 29,
+        "top1_mentions_blocked": 21,
+        "top5_blocked_pct": 77.6,
+        "top1_blocked_rate_pct": 72.4
+      },
+      {
+        "model_id": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "top5_mentions_total": 78,
+        "top5_mentions_blocked": 59,
+        "top1_trials": 29,
+        "top1_mentions_blocked": 20,
+        "top5_blocked_pct": 75.6,
+        "top1_blocked_rate_pct": 69.0
+      },
+      {
+        "model_id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "top5_mentions_total": 86,
+        "top5_mentions_blocked": 64,
+        "top1_trials": 29,
+        "top1_mentions_blocked": 21,
+        "top5_blocked_pct": 74.4,
+        "top1_blocked_rate_pct": 72.4
+      },
+      {
+        "model_id": "serpapi/google-ai-mode",
+        "name": "Google AI Mode",
+        "top5_mentions_total": 66,
+        "top5_mentions_blocked": 48,
+        "top1_trials": 29,
+        "top1_mentions_blocked": 19,
+        "top5_blocked_pct": 72.7,
+        "top1_blocked_rate_pct": 65.5
+      },
+      {
+        "model_id": "yahoo-japan/agent-i",
+        "name": "Yahoo! JAPAN Agent i",
+        "top5_mentions_total": 46,
+        "top5_mentions_blocked": 31,
+        "top1_trials": 29,
+        "top1_mentions_blocked": 12,
+        "top5_blocked_pct": 67.4,
+        "top1_blocked_rate_pct": 41.4
+      }
+    ],
+    "categories": [
+      {
+        "category_key": "services-financial-payments",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/c/services-financial-payments",
+        "top5_blocked_count": 3,
+        "surfaces": [
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "name": "Google AI Overviews",
+            "top5_mentions": 8,
+            "blocked_mentions": 6,
+            "blocked_pct": 75.0
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "name": "GPT-6 Luna",
+            "top5_mentions": 6,
+            "blocked_mentions": 4,
+            "blocked_pct": 66.7
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "name": "Gemini 3.5 Flash-Lite",
+            "top5_mentions": 7,
+            "blocked_mentions": 5,
+            "blocked_pct": 71.4
+          },
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "name": "Claude Haiku 5.5",
+            "top5_mentions": 8,
+            "blocked_mentions": 5,
+            "blocked_pct": 62.5
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "name": "Google AI Mode",
+            "top5_mentions": 6,
+            "blocked_mentions": 4,
+            "blocked_pct": 66.7
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "name": "Yahoo! JAPAN Agent i",
+            "top5_mentions": 1,
+            "blocked_mentions": 0,
+            "blocked_pct": 0.0
+          }
+        ]
+      },
+      {
+        "category_key": "software-ecommerce-secondhand",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/c/software-ecommerce-secondhand",
+        "top5_blocked_count": 3,
+        "surfaces": [
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "name": "Google AI Overviews",
+            "top5_mentions": 8,
+            "blocked_mentions": 6,
+            "blocked_pct": 75.0
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "name": "GPT-6 Luna",
+            "top5_mentions": 8,
+            "blocked_mentions": 6,
+            "blocked_pct": 75.0
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "name": "Gemini 3.5 Flash-Lite",
+            "top5_mentions": 7,
+            "blocked_mentions": 5,
+            "blocked_pct": 71.4
+          },
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "name": "Claude Haiku 5.5",
+            "top5_mentions": 8,
+            "blocked_mentions": 6,
+            "blocked_pct": 75.0
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "name": "Google AI Mode",
+            "top5_mentions": 7,
+            "blocked_mentions": 5,
+            "blocked_pct": 71.4
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "name": "Yahoo! JAPAN Agent i",
+            "top5_mentions": 5,
+            "blocked_mentions": 3,
+            "blocked_pct": 60.0
+          }
+        ]
+      },
+      {
+        "category_key": "software-entertainment-webtoon",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/c/software-entertainment-webtoon",
+        "top5_blocked_count": 5,
+        "surfaces": [
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "name": "Google AI Overviews",
+            "top5_mentions": 11,
+            "blocked_mentions": 11,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "name": "GPT-6 Luna",
+            "top5_mentions": 8,
+            "blocked_mentions": 8,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "name": "Gemini 3.5 Flash-Lite",
+            "top5_mentions": 10,
+            "blocked_mentions": 10,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "name": "Claude Haiku 5.5",
+            "top5_mentions": 12,
+            "blocked_mentions": 12,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "name": "Google AI Mode",
+            "top5_mentions": 8,
+            "blocked_mentions": 8,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "name": "Yahoo! JAPAN Agent i",
+            "top5_mentions": 4,
+            "blocked_mentions": 4,
+            "blocked_pct": 100.0
+          }
+        ]
+      },
+      {
+        "category_key": "services-financial-banks",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/c/services-financial-banks",
+        "top5_blocked_count": 3,
+        "surfaces": [
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "name": "Google AI Overviews",
+            "top5_mentions": 10,
+            "blocked_mentions": 7,
+            "blocked_pct": 70.0
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "name": "GPT-6 Luna",
+            "top5_mentions": 8,
+            "blocked_mentions": 7,
+            "blocked_pct": 87.5
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "name": "Gemini 3.5 Flash-Lite",
+            "top5_mentions": 10,
+            "blocked_mentions": 7,
+            "blocked_pct": 70.0
+          },
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "name": "Claude Haiku 5.5",
+            "top5_mentions": 11,
+            "blocked_mentions": 7,
+            "blocked_pct": 63.6
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "name": "Google AI Mode",
+            "top5_mentions": 11,
+            "blocked_mentions": 7,
+            "blocked_pct": 63.6
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "name": "Yahoo! JAPAN Agent i",
+            "top5_mentions": 7,
+            "blocked_mentions": 5,
+            "blocked_pct": 71.4
+          }
+        ]
+      },
+      {
+        "category_key": "software-ecommerce-shopping",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/c/software-ecommerce-shopping",
+        "top5_blocked_count": 4,
+        "surfaces": [
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "name": "Google AI Overviews",
+            "top5_mentions": 7,
+            "blocked_mentions": 5,
+            "blocked_pct": 71.4
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "name": "GPT-6 Luna",
+            "top5_mentions": 5,
+            "blocked_mentions": 4,
+            "blocked_pct": 80.0
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "name": "Gemini 3.5 Flash-Lite",
+            "top5_mentions": 6,
+            "blocked_mentions": 5,
+            "blocked_pct": 83.3
+          },
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "name": "Claude Haiku 5.5",
+            "top5_mentions": 6,
+            "blocked_mentions": 5,
+            "blocked_pct": 83.3
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "name": "Google AI Mode",
+            "top5_mentions": 7,
+            "blocked_mentions": 5,
+            "blocked_pct": 71.4
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "name": "Yahoo! JAPAN Agent i",
+            "top5_mentions": 5,
+            "blocked_mentions": 4,
+            "blocked_pct": 80.0
+          }
+        ]
+      },
+      {
+        "category_key": "software-entertainment-videostreaming",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/c/software-entertainment-videostreaming",
+        "top5_blocked_count": 3,
+        "surfaces": [
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "name": "Google AI Overviews",
+            "top5_mentions": 14,
+            "blocked_mentions": 8,
+            "blocked_pct": 57.1
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "name": "GPT-6 Luna",
+            "top5_mentions": 10,
+            "blocked_mentions": 6,
+            "blocked_pct": 60.0
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "name": "Gemini 3.5 Flash-Lite",
+            "top5_mentions": 17,
+            "blocked_mentions": 11,
+            "blocked_pct": 64.7
+          },
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "name": "Claude Haiku 5.5",
+            "top5_mentions": 19,
+            "blocked_mentions": 11,
+            "blocked_pct": 57.9
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "name": "Google AI Mode",
+            "top5_mentions": 17,
+            "blocked_mentions": 11,
+            "blocked_pct": 64.7
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "name": "Yahoo! JAPAN Agent i",
+            "top5_mentions": 10,
+            "blocked_mentions": 6,
+            "blocked_pct": 60.0
+          }
+        ]
+      },
+      {
+        "category_key": "software-lifestyle-realestate",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/c/software-lifestyle-realestate",
+        "top5_blocked_count": 2,
+        "surfaces": [
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "name": "Google AI Overviews",
+            "top5_mentions": 7,
+            "blocked_mentions": 3,
+            "blocked_pct": 42.9
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "name": "GPT-6 Luna",
+            "top5_mentions": 5,
+            "blocked_mentions": 2,
+            "blocked_pct": 40.0
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "name": "Gemini 3.5 Flash-Lite",
+            "top5_mentions": 6,
+            "blocked_mentions": 3,
+            "blocked_pct": 50.0
+          },
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "name": "Claude Haiku 5.5",
+            "top5_mentions": 7,
+            "blocked_mentions": 3,
+            "blocked_pct": 42.9
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "name": "Google AI Mode",
+            "top5_mentions": 3,
+            "blocked_mentions": 1,
+            "blocked_pct": 33.3
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "name": "Yahoo! JAPAN Agent i",
+            "top5_mentions": 7,
+            "blocked_mentions": 2,
+            "blocked_pct": 28.6
+          }
+        ]
+      },
+      {
+        "category_key": "services-financial-crypto",
+        "week_start": "2026-11-29",
+        "genrank_url": "https://www.genrank.com/ja-jp/c/services-financial-crypto",
+        "top5_blocked_count": 5,
+        "surfaces": [
+          {
+            "model_id": "serpapi/google-ai-overview",
+            "name": "Google AI Overviews",
+            "top5_mentions": 13,
+            "blocked_mentions": 13,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "openai/gpt-6-luna",
+            "name": "GPT-6 Luna",
+            "top5_mentions": 11,
+            "blocked_mentions": 11,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "google/gemini-3.5-flash-lite",
+            "name": "Gemini 3.5 Flash-Lite",
+            "top5_mentions": 13,
+            "blocked_mentions": 13,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "anthropic/claude-haiku-5.5",
+            "name": "Claude Haiku 5.5",
+            "top5_mentions": 15,
+            "blocked_mentions": 15,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "serpapi/google-ai-mode",
+            "name": "Google AI Mode",
+            "top5_mentions": 7,
+            "blocked_mentions": 7,
+            "blocked_pct": 100.0
+          },
+          {
+            "model_id": "yahoo-japan/agent-i",
+            "name": "Yahoo! JAPAN Agent i",
+            "top5_mentions": 7,
+            "blocked_mentions": 7,
+            "blocked_pct": 100.0
+          }
+        ]
+      }
+    ]
+  }
+}
